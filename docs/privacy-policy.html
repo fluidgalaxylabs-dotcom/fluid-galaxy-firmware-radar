@@ -1,44 +1,68 @@
-Fluid Galaxy Radar Gizlilik Politikası
-Yürürlük tarihi: 4 Kasım 2026
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fluid Galaxy Radar Gizlilik Politikası</title>
+  <style>
+    body { max-width: 760px; margin: 40px auto; padding: 0 20px; font-family: Arial, sans-serif; line-height: 1.55; color: #1f2937; }
+    h1, h2 { line-height: 1.25; }
+    a { color: #0756b8; }
+  </style>
+</head>
+<body>
+  <h1>Fluid Galaxy Radar Gizlilik Politikası</h1>
+  <p><strong>Yürürlük tarihi:</strong> 3 Aralık 2026</p>
 
-1. Genel
-Fluid Galaxy Radar, Samsung cihazları için model koduna göre resmi ve test firmware bilgilerini görüntüleyen bir uygulamadır. Bu politika, uygulamanın veri işleme uygulamalarını açıklar.
+  <h2>1. Genel</h2>
+  <p>Fluid Galaxy Radar, Samsung cihazları için model koduna göre resmi ve test firmware bilgilerini görüntüleyen bir uygulamadır. Bu politika, uygulamanın veri işleme uygulamalarını açıklar.</p>
 
-2. İşlenen bilgiler
-Uygulama hesap oluşturma veya giriş işlemi gerektirmez. Seçtiğiniz Samsung cihaz model kodu, CSC bölgesi, favorileriniz, tarama geçmişiniz, firmware kayıtlarınız, bildirim tercihleriniz ve arka plan kontrol ayarlarınız uygulama verisi olarak cihazınızda saklanır.
+  <h2>2. İşlenen bilgiler</h2>
+  <p>Uygulama hesap oluşturma veya giriş işlemi gerektirmez. Seçtiğiniz Samsung cihaz model kodu, CSC bölgesi, favorileriniz, tarama geçmişiniz, firmware kayıtlarınız, bildirim tercihleriniz ve arka plan kontrol ayarlarınız uygulama verisi olarak cihazınızda saklanır.</p>
+  <p>Firmware sorgularında seçilen model kodu ve CSC, Samsung firmware servislerine gönderilir. Test firmware taraması sırasında model kodu, test build haberlerini aramak için kamuya açık teknoloji haber yayınlarının servislerine de gönderilebilir; bu isteklerde CSC, favoriler veya cihazdaki tarama geçmişi gönderilmez. İstekler Android uygulaması tarafından otomatik yapılabilir ve ilgili yayınlar IP adresi ile standart teknik istek verilerini alabilir.</p>
+  <p>Firmware sürüm bilgisini eşleştirmek için model kodu ve build bilgisi bir sürüm metadatası servisine gönderilebilir. Uygulama dağıtımında ek firmware backend'i etkinleştirilmişse, ilgili sorguda model kodu ve CSC bu backend'e iletilir. Harici firmware araştırması kullanıcı tarafından başlatıldığında seçilen kapsam; tek model araştırmasında ayrıca model kodu, varsa CSC ve cihazda bilinen mevcut resmi build, yapılandırılmış araştırma backend'ine gönderilir.</p>
+  <p>Ağ servisleri IP adresi ve standart teknik HTTP başlıklarını işleyebilir. Uygulama bu ağ verilerinin üçüncü taraf sunuculardaki saklama süresini belirlemez.</p>
 
-Firmware sorgularında seçilen model kodu ve CSC, Samsung firmware servislerine gönderilir. Test firmware taraması sırasında model kodu, test build haberlerini aramak için kamuya açık teknoloji haber yayınlarının servislerine de gönderilebilir; bu isteklerde CSC, favoriler veya cihazdaki tarama geçmişi gönderilmez. İstekler Android uygulaması tarafından otomatik yapılabilir ve ilgili yayınlar IP adresi ile standart teknik istek verilerini alabilir.
+  <h2>3. Bilgi kullanımı</h2>
+  <ul>
+    <li>Seçilen Samsung model ve CSC için firmware sorgulamak.</li>
+    <li>Sonuçları cihazda tarama geçmişi ve mevcut firmware kayıtları olarak saklamak.</li>
+    <li>Kullanıcı seçimine göre yeni firmware bildirimi oluşturmak.</li>
+    <li>Arka plan kontrolünü planlanan aralıklarla çalıştırmak.</li>
+    <li>Favori cihazları ve uygulama tercihlerini hatırlamak.</li>
+    <li>Test firmware taraması sırasında kamuya açık teknoloji haber yayınlarındaki ilgili build haberlerini kontrol etmek.</li>
+    <li>Kullanıcının gönderdiği sorun bildirimlerini incelemek ve hataları düzeltmek.</li>
+    <li>Uygulamanın hangi telefon modellerinde, bölgelerde ve sürümlerde kullanıldığını anonim olarak saymak.</li>
+  </ul>
 
-Firmware sürüm bilgisini eşleştirmek için model kodu ve build bilgisi bir sürüm metadatası servisine gönderilebilir. Uygulama dağıtımında ek firmware backend'i etkinleştirilmişse, ilgili sorguda model kodu ve CSC bu backend'e iletilir. Harici firmware araştırması kullanıcı tarafından başlatıldığında seçilen kapsam; tek model araştırmasında ayrıca model kodu, varsa CSC ve cihazda bilinen mevcut resmi build, yapılandırılmış araştırma backend'ine gönderilir.
+  <h2>4. Bildirimler ve arka plan işlemler</h2>
+  <p>Android 13 veya üzerindeki cihazlarda bildirim izni sistem tarafından ve kullanıcı isteğiyle alınır. Arka plan kontrolü WorkManager tarafından yapılır ve kullanıcı bu ayarı uygulama içinden kapatabilir.</p>
 
-Ağ servisleri IP adresi ve standart teknik HTTP başlıklarını işleyebilir. Uygulama bu ağ verilerinin üçüncü taraf sunuculardaki saklama süresini belirlemez.
+  <h2>5. Üçüncü taraflar ve ağ servisleri</h2>
+  <p>Uygulama firmware sorguları için Samsung servislerine, sürüm eşlemesi için çevrim içi metadata servisine ve test taraması sırasında kamuya açık teknoloji haber yayınlarının servislerine erişebilir. Ek firmware veya araştırma backend'i yalnızca ilgili derlemede yapılandırılmışsa kullanılır. Bu hizmetler bağlantı verilerini ve kendilerine gönderilen sorgu alanlarını kendi gizlilik politikalarına göre işleyebilir. Uygulama reklam SDK'sı, üçüncü taraf analitik veya çökme raporlama SDK'sı kullanmaz; anonim kullanım istatistiği yalnızca geliştiricinin kendi sunucusuna gönderilir (bkz. bölüm 8).</p>
 
-3. Bilgi kullanımı
-Seçilen Samsung model ve CSC için firmware sorgulamak.
-Sonuçları cihazda tarama geçmişi ve mevcut firmware kayıtları olarak saklamak.
-Kullanıcı seçimine göre yeni firmware bildirimi oluşturmak.
-Arka plan kontrolünü planlanan aralıklarla çalıştırmak.
-Favori cihazları ve uygulama tercihlerini hatırlamak.
-Test firmware taraması sırasında kamuya açık teknoloji haber yayınlarındaki ilgili build haberlerini kontrol etmek.
-4. Bildirimler ve arka plan işlemler
-Android 13 veya üzerindeki cihazlarda bildirim izni sistem tarafından ve kullanıcı isteğiyle alınır. Arka plan kontrolü WorkManager tarafından yapılır ve kullanıcı bu ayarı uygulama içinden kapatabilir.
+  <h2>6. Harici firmware leak araştırması</h2>
+  <p>Kullanıcı harici firmware araştırmasını başlattığında uygulama, araştırma isteğini yapılandırılmış backend'e iletir. Tek model araştırmasında istek; model kodunu, seçilen CSC'yi ve cihazda biliniyorsa o model/CSC için mevcut resmi build'i içerebilir. Katalog araştırmasında kapsam bilgisi gönderilir. Backend, isteğe bağlı olarak herkese açık geliştirici tartışma ve kod barındırma hizmetlerinin arama API'sini kullanabilir; eşleşen herkese açık kayıtlar ve kaynak bağlantıları backend'de saklanıp uygulamaya döndürülür. Araştırma backend'i yapılandırılmamışsa bu özellik kullanılamaz. Backend'in saklama sınırları ve barındırma/log süreleri dağıtım yapılandırmasına bağlıdır; operatör bunları açıklamalı ve yönetmelidir.</p>
+  <p>Bu araştırma isteği favorileri, yerel tarama geçmişini, hesap bilgilerini veya firmware hash'lerini içermez. Zamanlanmış katalog araştırması ancak backend tarafında etkinleştirilirse çalışır. Araştırma sonuçları harici bildirim niteliğindedir; Samsung FOTA tarafından doğrulanmış veya yüklenebilir firmware olduklarını göstermez. Backend ve üçüncü taraf arama servisleri IP adresi ve teknik istek verilerini kendi politikalarına göre işleyebilir.</p>
 
-5. Üçüncü taraflar ve ağ servisleri
-Uygulama firmware sorguları için Samsung servislerine, sürüm eşlemesi için çevrim içi metadata servisine ve test taraması sırasında kamuya açık teknoloji haber yayınlarının servislerine erişebilir. Ek firmware veya araştırma backend'i yalnızca ilgili derlemede yapılandırılmışsa kullanılır. Bu hizmetler bağlantı verilerini ve kendilerine gönderilen sorgu alanlarını kendi gizlilik politikalarına göre işleyebilir. Uygulama reklam SDK'sı, analitik veya çökme raporlama SDK'sı kullanmaz.
+  <h2>7. Sorun bildirimi</h2>
+  <p>Uygulamadaki "Sorun bildir" kutusunu kullanırsanız bildiriminiz, e-posta uygulaması açılmadan, geliştiricinin Cloudflare üzerinde çalışan sunucusuna HTTPS ile gönderilir. Bildirim; seçtiğiniz sorun türünü, yazarsanız notunuzu, adınızı ve yanıt almak için e-posta adresinizi (üçü de isteğe bağlıdır), uygulamada seçili model kodunu, CSC'yi ve build'i, ilgili kartın durumunu (ör. Kore modeli ve build'i, tahmin hatası nedeni), uygulama sürümünü ve dilini, ayrıca telefonunuzun kendi model kodunu ve CSC bölgesini içerir. Bu bilgilerin ekleneceği kutuda belirtilir.</p>
+  <p>Bildirim hesap bilgisi, cihaz kimliği, favoriler veya tarama geçmişi içermez. Kötüye kullanımı sınırlamak için sunucu IP adresinizin tek yönlü, günlük değişen bir özetini kısa süreli sayaçta kullanır; IP adresi bildirimle birlikte saklanmaz. Bildirim içeriği geliştiriciye Telegram mesajı olarak da iletilir. E-posta adresi yalnızca bildiriminize yanıt vermek için kullanılır; pazarlama amacıyla kullanılmaz ve kimseyle paylaşılmaz. Bildirimler yalnızca sorunları incelemek ve uygulamayı düzeltmek için kullanılır, gerektiği sürece saklanır ve satılmaz. Bir bildirimin silinmesini aşağıdaki iletişim adresinden isteyebilirsiniz.</p>
 
-6. Harici firmware leak araştırması
-Kullanıcı harici firmware araştırmasını başlattığında uygulama, araştırma isteğini yapılandırılmış backend'e iletir. Tek model araştırmasında istek; model kodunu, seçilen CSC'yi ve cihazda biliniyorsa o model/CSC için mevcut resmi build'i içerebilir. Katalog araştırmasında kapsam bilgisi gönderilir. Backend, isteğe bağlı olarak herkese açık geliştirici tartışma ve kod barındırma hizmetlerinin arama API'sini kullanabilir; eşleşen herkese açık kayıtlar ve kaynak bağlantıları backend'de saklanıp uygulamaya döndürülür. Araştırma backend'i yapılandırılmamışsa bu özellik kullanılamaz. Backend'in saklama sınırları ve barındırma/log süreleri dağıtım yapılandırmasına bağlıdır; operatör bunları açıklamalı ve yönetmelidir.
+  <h2>8. Anonim kullanım istatistiği</h2>
+  <p>Uygulama kurulduğunda ve her güncellemeden sonra bir kez, geliştiricinin Cloudflare üzerinde çalışan sunucusuna HTTPS ile şu bilgileri gönderir: telefonunuzun model kodu (ör. SM-S938B), telefonunuzun kendi CSC bölgesi (ör. TUR), uygulama sürümü, uygulama dili, Android SDK sürümü ve rastgele oluşturulmuş bir kurulum numarası. Kurulum numarası yalnızca aynı kurulumun aynı sürüm için iki kez sayılmasını önler; cihaz kimliği, reklam kimliği veya hesap bilgisi değildir ve uygulama yeniden kurulduğunda değişir.</p>
+  <p>Bu bilgiler yalnızca uygulamanın hangi modellerde, bölgelerde ve sürümlerde kullanıldığını saymak için kullanılır; adınız, e-postanız, konumunuz, favorileriniz veya tarama geçmişiniz gönderilmez. IP adresiniz istatistikle birlikte saklanmaz; kötüye kullanımı sınırlamak için yalnızca günlük değişen tek yönlü bir özeti kısa süreli kullanılır. Bilgiler satılmaz ve kimseyle paylaşılmaz. Bu gönderimi Ayarlar &gt; Gizlilik &gt; "Anonim istatistik gönder" anahtarıyla istediğiniz zaman kapatabilirsiniz.</p>
 
-Bu araştırma isteği favorileri, yerel tarama geçmişini, hesap bilgilerini veya firmware hash'lerini içermez. Zamanlanmış katalog araştırması ancak backend tarafında etkinleştirilirse çalışır. Araştırma sonuçları harici bildirim niteliğindedir; Samsung FOTA tarafından doğrulanmış veya yüklenebilir firmware olduklarını göstermez. Backend ve üçüncü taraf arama servisleri IP adresi ve teknik istek verilerini kendi politikalarına göre işleyebilir.
+  <h2>9. Saklama ve silme</h2>
+  <p>Model, CSC, favori, tarama geçmişi, firmware kayıtları ve ayarlar cihazınızda yerel olarak saklanır. Sorun bildirimleri ve anonim istatistik kayıtları geliştiricinin Cloudflare D1 veritabanında saklanır; bir sorun bildiriminin silinmesini iletişim adresinden isteyebilirsiniz. Harici araştırma backend'i kullanılırsa, araştırma kayıtları backend dağıtımında saklanabilir; bu kayıtların silinmesi ve saklama süresi backend operatörünün sorumluluğundadır. Uygulama verilerini cihaz ayarlarından silerek veya uygulamayı kaldırarak cihazdaki yerel verileri kaldırabilirsiniz. Üçüncü taraf servislerdeki bağlantı kayıtlarının yönetimi ilgili sağlayıcıların politikalarına bağlıdır.</p>
 
-7. Saklama ve silme
-Model, CSC, favori, tarama geçmişi, firmware kayıtları ve ayarlar cihazınızda yerel olarak saklanır. Harici araştırma backend'i kullanılırsa, araştırma kayıtları backend dağıtımında saklanabilir; bu kayıtların silinmesi ve saklama süresi backend operatörünün sorumluluğundadır. Uygulama verilerini cihaz ayarlarından silerek veya uygulamayı kaldırarak cihazdaki yerel verileri kaldırabilirsiniz. Üçüncü taraf servislerdeki bağlantı kayıtlarının yönetimi ilgili sağlayıcıların politikalarına bağlıdır.
+  <h2>10. Çocukların gizliliği</h2>
+  <p>Uygulama kullanıcı hesapları veya çocuklara özel veri toplama amacıyla tasarlanmamıştır.</p>
 
-8. Çocukların gizliliği
-Uygulama kullanıcı hesapları veya çocuklara özel veri toplama amacıyla tasarlanmamıştır.
+  <h2>11. Değişiklikler</h2>
+  <p>Bu politika güncelleme sırasında değiştirilebilir. Güncel sürüm bu sayfadaki yürürlük tarihi ile birlikte yayımlanır.</p>
 
-9. Değişiklikler
-Bu politika güncelleme sırasında değiştirilebilir. Güncel sürüm bu sayfadaki yürürlük tarihi ile birlikte yayımlanır.
-
-10. İletişim
-Gizlilik ile ilgili sorular için: fluidgalaxylabs@gmail.com
+  <h2>12. İletişim</h2>
+  <p>Gizlilik ile ilgili sorular için: <a href="mailto:fluidgalaxylabs@gmail.com">fluidgalaxylabs@gmail.com</a></p>
+</body>
+</html>
