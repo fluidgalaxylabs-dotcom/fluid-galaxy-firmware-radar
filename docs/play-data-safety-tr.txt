@@ -1,21 +1,128 @@
-Play Console Veri Güvenliği için kontrol özeti
+Google Play Data safety / release form preparation
 
-Hesap gerekliliği: Hayır
-Uygulama içi hesap oluşturma: Hayır
-Reklam SDKları: Hayır
-Analitik/Crash SDKları: Hayır
+This is a code-based preparation guide, not a submitted Play Console declaration.
+The developer must verify it against the exact release artifact, production
+endpoint configuration, third-party terms, and current Play Console form.
 
-Kullanıcıdan veya cihazdan işlenen bilgiler:
-- Samsung model kodu: cihaz özellikleri için kullanılan tercihler/veriler
-- CSC bölgesi: cihaz özellikleri için kullanılan tercihler/veriler
-- Uygulama tercihleri ve favoriler: tercihler olarak cihazda saklanır
-- Tarama geçmişi ve firmware kayıtları: cihazda saklanır
+Privacy policy URL to enter in Play Console:
+https://fluidgalaxylabs-dotcom.github.io/fluid-galaxy-firmware-radar/privacy-policy.html
 
-Ağ üzerinden aktarılan bilgiler:
-- Model kodu ve CSC, Samsung FOTA sunucularına firmware sorgusu amacıyla gönderilir
-- Yapılandırılmış sürüm/test sağlayıcıları kullanılabilir
-- Android ağ protokolleri normal olarak IP adresini ve HTTP teknik başlıklarını sunuculara aktarabilir
+The same URL is in `docs/play-store-listing-tr.txt`. The currently published
+GitHub Pages copy was checked on 4 November 2026 and still showed the 30 October
+policy. Do not treat the revised local HTML as live until the repository change
+is published and the URL is rechecked.
 
-Veri şifreleme: Ağ bağlantıları HTTPS üzerinden yapılır. Yerel cihaz verileri uygulama tarafından Android depolama mekanizmalarında tutulur.
-Veri silme: Uygulama verileri uygulama ayarları üzerinden temizlenebilir veya uygulama kaldırıldığında cihaz verileri kaldırılabilir.
-Kullanıcı verileri üçüncü taraf reklam veya analitiklere satılmaz ve paylaşılmaz.
+Current code behavior
+- No account, registration, advertising SDK, third-party analytics SDK, or crash-reporting SDK.
+- Model, CSC, favorites, app settings, firmware records, scan history, and cached
+  public-source reports are stored locally by the Android app.
+- Samsung model and CSC values are sent to Samsung firmware services. Model
+  codes are also sent to public technology-news services during test firmware
+  report checks. These news lookups send the model code, not the selected CSC,
+  favorites, or local scan history.
+- Model and build identifiers may be sent to an online firmware-version metadata
+  service to resolve Android/One UI evidence.
+- If an optional FOTA/test-build backend is configured in the distributed app,
+  model and CSC values may be sent to that backend for firmware lookups.
+- When a user starts Firmware Leak Research, the selected phone/tablet model code
+  and research scope are sent to the configured backend. For a single-model scan,
+  the CSC entered by the user and a locally known stable AP build for that exact
+  model/CSC may also be sent. The backend may query public developer discussion
+  and code-hosting search services with the available model, CSC, and AP context.
+  Public report fields, links, and research history may be stored by the
+  configured backend; hosting and log retention depend on that deployment.
+  Research requests do not include firmware hashes, favorites, account data, or
+  local scan history.
+- Scheduled catalog research is optional and disabled by default. When enabled,
+  the backend may send catalog phone/tablet model queries while the app is
+  closed. Confirm report/history limits and server/proxy log retention against
+  the actual production deployment.
+- In-app problem reports ("Sorun bildir", added 2 December 2026): when the user
+  sends one, the app POSTs over HTTPS to the developer's Cloudflare Worker
+  (firmware-radar-api.firmware-radar-api.workers.dev). Sent: chosen issue type,
+  optional note, optional name, optional reply email address, selected model/CSC/build, card state (Korea
+  model/build, estimate failure reason, region), app version and language, and
+  the phone's own model code and CSC (the sheet states this). Stored in Cloudflare
+  D1 and forwarded to the developer via Telegram. No account, device ID, Android
+  ID, favorites or scan history. The IP is only used as a salted daily hash for
+  rate limiting and is not stored with the report. Unsent reports are retried
+  by WorkManager when the device is back online.
+- Anonymous install statistics (added 3 December 2026): once after install and
+  once after each app update (new versionCode), WorkManager POSTs to the same
+  Cloudflare Worker (/v1/ping): a random app-generated install UUID (not a
+  device/advertising ID, regenerated on reinstall), app version and versionCode,
+  the phone's model code, the phone's own CSC, app language and Android SDK.
+  Stored only in Cloudflare D1 (table install_pings, one row per install and
+  version); no Telegram message. IP is only used as a salted daily hash for rate
+  limiting and is not stored. On by default; Settings > Gizlilik > "Anonim
+  istatistik gönder" switches it off.
+- Network endpoints may process IP addresses and technical request metadata.
+  Determine actual server/proxy log retention from the production deployment.
+- The app does not intentionally send favorites, local scan history, account data,
+  contacts, or other personal content to external firmware/news lookup services.
+- Android-to-backend requests in a Play release must use HTTPS. The backend service
+  itself binds to loopback; a remote deployment requires a separately authenticated
+  reverse proxy.
+
+Suggested form answers to review in Play Console
+- Data collection: Yes. Firmware model/CSC/build queries are transmitted off
+  device to perform the requested lookups; do not select "no data collected."
+- Data type: App activity > In-app search history is the closest listed type
+  for model/CSC/build lookup queries. Verify this against the current form's
+  definitions and the actual release behavior.
+- Purpose: App functionality.
+- Optional or required: Optional, because a person can choose whether to run a
+  lookup and can use the app without starting one.
+- Sharing: Conservatively disclose sharing with the third-party lookup services
+  that receive query fields. Only use a Play sharing exception if the particular
+  transfer meets Google's current exception criteria; the public-news requests
+  may happen automatically as part of a scan.
+- Encryption in transit: Yes for the current release paths: direct endpoints
+  use HTTPS, and release builds reject a configured non-HTTPS firmware backend.
+  Recheck the actual release configuration before submitting.
+- Deletion request mechanism: No dedicated user data deletion request flow is
+  implemented. Users can clear local app data/uninstall; third-party service
+  retention is governed by those services and is not deleted by the app.
+- Problem reports (additional rows to tick):
+  * Personal info > Name: collected, optional, purpose App functionality
+    (support), not shared.
+  * Personal info > Email address: collected, optional, purpose Developer
+    communications (replying to the report), not shared.
+  * App activity > Other user-generated content (the note): collected, optional,
+    purpose App functionality, not shared.
+  * App info and performance > Diagnostics (issue type, card state, app version,
+    phone model and CSC): collected, optional, purpose App functionality, not
+    shared.
+  * Not "shared": Cloudflare and Telegram act as service providers processing
+    the reports for the developer. Recheck against the form's current definition.
+  * Deletion: users can ask by email (fluidgalaxylabs@gmail.com) to delete a
+    report; say "Users can request that data be deleted" if the form asks.
+- Anonymous statistics (additional rows to tick):
+  * App info and performance > Diagnostics (phone model, phone CSC, app
+    version, Android SDK, app language): collected, optional (users can turn it
+    off in Settings), purpose Analytics, not shared.
+  * Device or other IDs (the random app-generated install ID): collected,
+    optional, purpose Analytics, not shared. It is not a hardware or advertising
+    ID, but Play counts app-instance IDs here; declare it conservatively.
+  * Data is not used for advertising or sold.
+- Do not declare account IDs, contacts, or precise location based on current app
+  code; no account, advertising ID or unique hardware ID is sent by the app.
+  Separately verify whether production service operators collect IP-derived
+  approximate location or retain request logs, and reflect any applicable
+  handling in the form and policy.
+
+Before submitting
+1. Publish the revised `docs/privacy-policy.html` to the URL above and verify
+   the live page contains the 4 November 2026 policy.
+2. In Play Console, enter that exact privacy URL and complete the Data safety
+   form using the exact release endpoint configuration and confirmed provider
+   practices. Review the form's current definitions; this guide is not a
+   substitute for the developer's declaration.
+3. Ensure the privacy policy, Data safety answers, production artifact,
+   endpoint behavior, and server/proxy retention are consistent.
+4. Review the applicable third-party API and publisher terms, access policies,
+   rate limits, privacy practices, retention, and attribution requirements.
+   Free access alone does not establish commercial-use permission.
+5. Test production endpoints, HTTPS configuration, authentication boundary,
+   rate limits, and outage behavior. Samsung FOTA scans must continue to work if
+   optional backend or public-news lookup services are unavailable.

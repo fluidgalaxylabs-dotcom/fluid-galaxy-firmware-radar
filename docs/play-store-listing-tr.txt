@@ -16,7 +16,7 @@ Ana özellikler:
 - İsteğe bağlı arka plan kontrolleri
 - Türkiye dahil çoklu dil desteği
 
-Uygulama seçilen Samsung model kodu ve CSC bölgesiyle ağ üzerinden sorgu yapar. Tarama sonuçları cihazda saklanır. Canlı firmware yanıtları ve kaynak erişimi zaman içinde değişebilir; uygulama sonuçları resmi dağıtım veya cihazın güncellenmeye uygun olduğu anlamına gelmez.
+Uygulama seçilen Samsung model kodu ve CSC bölgesiyle ağ üzerinden sorgu yapar. Test firmware taramasında model kodu ayrıca kamuya açık teknoloji haber servislerinde build haberi aramak için kullanılabilir; bu aramalara CSC, favoriler veya yerel tarama geçmişi gönderilmez. Sürüm eşlemesi için model ve build bilgisi çevrim içi metadata servisine gönderilebilir. Tarama sonuçları cihazda saklanır. Canlı firmware yanıtları ve kaynak erişimi zaman içinde değişebilir; uygulama sonuçları resmi dağıtım veya cihazın güncellenmeye uygun olduğu anlamına gelmez.
 
 İletişim:
 fluidgalaxylabs@gmail.com
