@@ -99,8 +99,12 @@ Suggested form answers to review in Play Console
     report; say "Users can request that data be deleted" if the form asks.
 - Anonymous statistics (additional rows to tick):
   * App info and performance > Diagnostics (phone model, phone CSC, app
-    version, Android SDK, app language): collected, optional (users can turn it
-    off in Settings), purpose Analytics, not shared.
+    version, Android SDK, app language, install source as play/other/unknown,
+    and from 1.9.3 anonymous problem events: problem type, short error code,
+    selected model/CSC, at most once a day): collected, optional (users can
+    turn it off in Settings), purposes Analytics and App functionality
+    (troubleshooting), not shared. Update the Diagnostics row: tick
+    "App functionality" as a purpose if it is not ticked yet.
   * Device or other IDs (the random app-generated install ID): collected,
     optional, purpose Analytics, not shared. It is not a hardware or advertising
     ID, but Play counts app-instance IDs here; declare it conservatively.
