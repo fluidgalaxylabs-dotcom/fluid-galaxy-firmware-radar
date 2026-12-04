@@ -80,9 +80,11 @@ Suggested form answers to review in Play Console
 - Encryption in transit: Yes for the current release paths: direct endpoints
   use HTTPS, and release builds reject a configured non-HTTPS firmware backend.
   Recheck the actual release configuration before submitting.
-- Deletion request mechanism: No dedicated user data deletion request flow is
-  implemented. Users can clear local app data/uninstall; third-party service
-  retention is governed by those services and is not deleted by the app.
+- Deletion request mechanism: Users can request deletion of problem reports by
+  email (fluidgalaxylabs@gmail.com, subject "Fluid Galaxy Radar data deletion");
+  handled within 30 days, see privacy policy section 10 (#veri-silme). Local app
+  data is removed by clearing app data/uninstalling; third-party service
+  retention is governed by those services.
 - Problem reports (additional rows to tick):
   * Personal info > Name: collected, optional, purpose App functionality
     (support), not shared.
