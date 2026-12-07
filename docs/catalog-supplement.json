@@ -1,8 +1,12 @@
 {
   "schemaVersion": 1,
+  "dataVersion": "2026.12.07-1",
   "cscCountries": {},
   "devices": [],
   "koreanCounterparts": {},
   "cscFallbacks": {},
+  "oneUiReleases": [],
+  "versionMappings": [],
+  "noEstimateModels": [],
   "fixNotices": []
 }
