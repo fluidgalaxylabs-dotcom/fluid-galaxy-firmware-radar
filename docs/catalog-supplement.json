@@ -1,8 +1,36 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.07-1",
+  "dataVersion": "2026.12.08-1",
   "cscCountries": {},
-  "devices": [],
+  "devices": [
+    {
+      "modelCode": "SM-A075M",
+      "marketingName": "Samsung Galaxy A07",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A07",
+      "releaseYear": 2025,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A135M",
+      "marketingName": "Samsung Galaxy A13",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A13",
+      "releaseYear": 2022,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A155M",
+      "marketingName": "Samsung Galaxy A15 LTE",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A15",
+      "releaseYear": 2023,
+      "connectivity": "LTE"
+    }
+  ],
   "koreanCounterparts": {},
   "cscFallbacks": {},
   "oneUiReleases": [],
