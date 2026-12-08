@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.09-1",
+  "dataVersion": "2026.12.09-2",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -406,7 +406,19 @@
   ],
   "koreanCounterparts": {
     "SM-S356V": "SM-A356N",
-    "SM-S366V": "SM-A366N"
+    "SM-S366V": "SM-A366N",
+    "SM-T295": "SM-T295N",
+    "SM-T505": "SM-T505N",
+    "SM-T595": "SM-T595N",
+    "SM-T725": "SM-T725N",
+    "SM-T835": "SM-T835N",
+    "SM-T865": "SM-T865N",
+    "SM-T875": "SM-T875N",
+    "SM-P615": "SM-P615N",
+    "SM-P619": "SM-P619N",
+    "SM-X205": "SM-X205N",
+    "SM-T385": "SM-T385S",
+    "SM-E366B": "SM-M366K"
   },
   "cscFallbacks": {},
   "oneUiReleases": [],
