@@ -1,8 +1,11 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08-7",
+  "dataVersion": "2026.12.08-8",
   "cscCountries": {
-    "FWD": "MA"
+    "FWD": "MA",
+    "TFV": "US",
+    "TFA": "US",
+    "TFO": "US"
   },
   "devices": [
     {
@@ -247,9 +250,164 @@
       "generation": "A9+ (2025)",
       "releaseYear": 2025,
       "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S166V",
+      "marketingName": "Samsung Galaxy A16 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A16 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S156V",
+      "marketingName": "Samsung Galaxy A15 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A15 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S176V",
+      "marketingName": "Samsung Galaxy A17 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A17 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S146VL",
+      "marketingName": "Samsung Galaxy A14 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A14 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S136DL",
+      "marketingName": "Samsung Galaxy A13 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A13 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S134DL",
+      "marketingName": "Samsung Galaxy A03s",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A03s",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S135DL",
+      "marketingName": "Samsung Galaxy A03s",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A03s",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S236DL",
+      "marketingName": "Samsung Galaxy A23 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A23 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S237VL",
+      "marketingName": "Samsung Galaxy A23 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A23 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S127DL",
+      "marketingName": "Samsung Galaxy A12",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A12",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S102DL",
+      "marketingName": "Samsung Galaxy A10e",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A10e",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S111DL",
+      "marketingName": "Samsung Galaxy A01",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A01",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S215DL",
+      "marketingName": "Samsung Galaxy A21",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A21",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S515DL",
+      "marketingName": "Samsung Galaxy A51",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A51",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S506DL",
+      "marketingName": "Samsung Galaxy A50",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A50",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S205DL",
+      "marketingName": "Samsung Galaxy A20",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A20",
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-S266V",
+      "marketingName": "Samsung Galaxy A26 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A26 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S356V",
+      "marketingName": "Samsung Galaxy A35 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A35 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-S366V",
+      "marketingName": "Samsung Galaxy A36 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A36 5G",
+      "connectivity": "5G"
     }
   ],
-  "koreanCounterparts": {},
+  "koreanCounterparts": {
+    "SM-S356V": "SM-A356N",
+    "SM-S366V": "SM-A366N"
+  },
   "cscFallbacks": {},
   "oneUiReleases": [],
   "versionMappings": [],
