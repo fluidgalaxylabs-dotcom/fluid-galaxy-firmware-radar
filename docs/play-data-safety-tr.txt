@@ -13,7 +13,8 @@ policy. Do not treat the revised local HTML as live until the repository change
 is published and the URL is rechecked.
 
 Current code behavior
-- No account, registration, advertising SDK, third-party analytics SDK, or crash-reporting SDK.
+- No account, registration, advertising SDK, or crash-reporting SDK. One third-party
+  SDK collects data: Google ML Kit text recognition (see "Google ML Kit" below).
 - Model, CSC, favorites, app settings, firmware records, scan history, and cached
   public-source reports are stored locally by the Android app.
 - Samsung model and CSC values are sent to Samsung firmware services. Model
@@ -111,6 +112,24 @@ Suggested form answers to review in Play Console
     optional, purpose Analytics, not shared. It is not a hardware or advertising
     ID, but Play counts app-instance IDs here; declare it conservatively.
   * Data is not used for advertising or sold.
+- Google ML Kit (text recognition, bundled; added 8 December 2026). The app reads
+  version text in news images on the device; the images and recognized text are
+  not sent. ML Kit itself sends Google diagnostics and usage data
+  (https://developers.google.com/ml-kit/android-data-disclosure): device
+  information (manufacturer, model, OS version/build), app package name and
+  version, a per-installation ML Kit identifier, performance metrics, error
+  codes, API configuration and event types. It is sent over HTTPS and Google
+  does not transfer it to third parties. It runs whenever the news card reads
+  images and the in-app statistics switch does NOT turn it off.
+  Form changes:
+  * App info and performance > Diagnostics: keep "collected"; change it from
+    "optional" to "required" (ML Kit's part cannot be turned off by the user);
+    add purpose "Analytics" if missing.
+  * Device or other IDs: keep "collected"; change it to "required" for the same
+    reason (ML Kit's per-installation ID).
+  * Shared: leave "No". Google processes this data as the SDK provider on the
+    developer's behalf; recheck against the form's current definition.
+  * Encrypted in transit: Yes.
 - Do not declare account IDs, contacts, or precise location based on current app
   code; no account, advertising ID or unique hardware ID is sent by the app.
   Separately verify whether production service operators collect IP-derived
