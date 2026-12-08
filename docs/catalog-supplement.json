@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08-6",
+  "dataVersion": "2026.12.08-7",
   "cscCountries": {
     "FWD": "MA"
   },
@@ -121,6 +121,132 @@
       "generation": "Note10",
       "releaseYear": 2019,
       "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-W9023",
+      "marketingName": "Samsung W23",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W23",
+      "releaseYear": 2022,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W7023",
+      "marketingName": "Samsung W23 Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W23 Flip",
+      "releaseYear": 2022,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W9024",
+      "marketingName": "Samsung W24",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W24",
+      "releaseYear": 2023,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W7024",
+      "marketingName": "Samsung W24 Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W24 Flip",
+      "releaseYear": 2023,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W9025",
+      "marketingName": "Samsung W25",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W25",
+      "releaseYear": 2024,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W7025",
+      "marketingName": "Samsung W25 Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W25 Flip",
+      "releaseYear": 2024,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W9026",
+      "marketingName": "Samsung W26",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W26",
+      "releaseYear": 2025,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-W9027",
+      "marketingName": "Samsung W27",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "W27",
+      "releaseYear": 2026,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-M076B",
+      "marketingName": "Samsung Galaxy M17e 5G",
+      "deviceType": "phone",
+      "series": "M",
+      "generation": "M17e",
+      "releaseYear": 2026,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-E076B",
+      "marketingName": "Samsung Galaxy F70e 5G",
+      "deviceType": "phone",
+      "series": "F",
+      "generation": "F70e",
+      "releaseYear": 2026,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-E176E",
+      "marketingName": "Samsung Galaxy F70 5G",
+      "deviceType": "phone",
+      "series": "F",
+      "generation": "F70",
+      "releaseYear": 2026,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-M476B",
+      "marketingName": "Samsung Galaxy M47 5G",
+      "deviceType": "phone",
+      "series": "M",
+      "generation": "M47",
+      "releaseYear": 2026,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-X210R",
+      "marketingName": "Samsung Galaxy Tab A9+ (2025)",
+      "deviceType": "tablet",
+      "series": "Tab A",
+      "generation": "A9+ (2025)",
+      "releaseYear": 2025,
+      "connectivity": "Wi-Fi"
+    },
+    {
+      "modelCode": "SM-X216R",
+      "marketingName": "Samsung Galaxy Tab A9+ 5G (2025)",
+      "deviceType": "tablet",
+      "series": "Tab A",
+      "generation": "A9+ (2025)",
+      "releaseYear": 2025,
+      "connectivity": "5G"
     }
   ],
   "koreanCounterparts": {},
@@ -141,7 +267,21 @@
         "SM-N975F",
         "SM-X133",
         "SM-A245N",
-        "SM-A175N"
+        "SM-A175N",
+        "SM-W9023",
+        "SM-W7023",
+        "SM-W9024",
+        "SM-W7024",
+        "SM-W9025",
+        "SM-W7025",
+        "SM-W9026",
+        "SM-W9027",
+        "SM-M076B",
+        "SM-E076B",
+        "SM-E176E",
+        "SM-M476B",
+        "SM-X210R",
+        "SM-X216R"
       ],
       "cscs": [],
       "publishedOn": "2026-12-09"
