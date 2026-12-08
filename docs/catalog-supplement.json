@@ -1,7 +1,9 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08-1",
-  "cscCountries": {},
+  "dataVersion": "2026.12.08-2",
+  "cscCountries": {
+    "FWD": "MA"
+  },
   "devices": [
     {
       "modelCode": "SM-A075M",
@@ -28,6 +30,15 @@
       "series": "A",
       "generation": "A15",
       "releaseYear": 2023,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-J737P",
+      "marketingName": "Samsung Galaxy J7 Refine",
+      "deviceType": "phone",
+      "series": "J",
+      "generation": "J7",
+      "releaseYear": 2018,
       "connectivity": "LTE"
     }
   ],
