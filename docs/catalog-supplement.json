@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08-2",
+  "dataVersion": "2026.12.08-6",
   "cscCountries": {
     "FWD": "MA"
   },
@@ -40,6 +40,87 @@
       "generation": "J7",
       "releaseYear": 2018,
       "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-X133",
+      "marketingName": "Samsung Galaxy Tab A11",
+      "deviceType": "tablet",
+      "series": "Tab A",
+      "generation": "A11",
+      "releaseYear": 2025,
+      "connectivity": "Wi-Fi"
+    },
+    {
+      "modelCode": "SM-A245N",
+      "marketingName": "Samsung Galaxy A24",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A24",
+      "releaseYear": 2023,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A175N",
+      "marketingName": "Samsung Galaxy A17 LTE",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A17",
+      "releaseYear": 2025,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A715F",
+      "marketingName": "Samsung Galaxy A71",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A71",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A145P",
+      "marketingName": "Samsung Galaxy A14",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A14",
+      "releaseYear": 2023,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A125F",
+      "marketingName": "Samsung Galaxy A12",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A12",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A705F",
+      "marketingName": "Samsung Galaxy A70",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A70",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G975F",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N975F",
+      "marketingName": "Samsung Galaxy Note10+",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
     }
   ],
   "koreanCounterparts": {},
@@ -47,5 +128,38 @@
   "oneUiReleases": [],
   "versionMappings": [],
   "noEstimateModels": [],
-  "fixNotices": []
+  "fixNotices": [
+    {
+      "id": "catalog-models-2026-12-08",
+      "kind": "model",
+      "models": [
+        "SM-A715F",
+        "SM-A145P",
+        "SM-A125F",
+        "SM-A705F",
+        "SM-G975F",
+        "SM-N975F",
+        "SM-X133",
+        "SM-A245N",
+        "SM-A175N"
+      ],
+      "cscs": [],
+      "publishedOn": "2026-12-09"
+    }
+  ],
+  "changelogCscs": {
+    "models": {
+      "SM-J737P": [
+        "SPR"
+      ]
+    },
+    "regions": {
+      "BST": [
+        "SPR"
+      ],
+      "VMU": [
+        "SPR"
+      ]
+    }
+  }
 }
