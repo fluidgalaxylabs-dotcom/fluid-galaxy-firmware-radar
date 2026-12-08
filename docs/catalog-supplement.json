@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.08-8",
+  "dataVersion": "2026.12.09-1",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -440,6 +440,33 @@
         "SM-M476B",
         "SM-X210R",
         "SM-X216R"
+      ],
+      "cscs": [],
+      "publishedOn": "2026-12-09"
+    },
+    {
+      "id": "tracfone-models-2026-12-09",
+      "kind": "model",
+      "models": [
+        "SM-S102DL",
+        "SM-S111DL",
+        "SM-S127DL",
+        "SM-S134DL",
+        "SM-S135DL",
+        "SM-S136DL",
+        "SM-S146VL",
+        "SM-S156V",
+        "SM-S166V",
+        "SM-S176V",
+        "SM-S205DL",
+        "SM-S215DL",
+        "SM-S236DL",
+        "SM-S237VL",
+        "SM-S266V",
+        "SM-S356V",
+        "SM-S366V",
+        "SM-S506DL",
+        "SM-S515DL"
       ],
       "cscs": [],
       "publishedOn": "2026-12-09"
