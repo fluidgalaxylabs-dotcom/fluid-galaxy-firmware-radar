@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.09-2",
+  "dataVersion": "2026.12.09-3",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -401,6 +401,15 @@
       "deviceType": "phone",
       "series": "A",
       "generation": "A36 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G990E",
+      "marketingName": "Samsung Galaxy S21 FE",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S21 FE",
+      "releaseYear": 2022,
       "connectivity": "5G"
     }
   ],
