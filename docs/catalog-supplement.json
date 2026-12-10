@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.10-2",
+  "dataVersion": "2026.12.10-3",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -1055,6 +1055,51 @@
       "connectivity": "LTE"
     },
     {
+      "modelCode": "SM-N976B",
+      "marketingName": "Samsung Galaxy Note10+ 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N976N",
+      "marketingName": "Samsung Galaxy Note10+ 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N9760",
+      "marketingName": "Samsung Galaxy Note10+ 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N976U",
+      "marketingName": "Samsung Galaxy Note10+ 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N971N",
+      "marketingName": "Samsung Galaxy Note10 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
       "modelCode": "SM-N770F",
       "marketingName": "Samsung Galaxy Note10 Lite",
       "deviceType": "phone",
@@ -1489,7 +1534,12 @@
         "SM-F907N",
         "SM-F916N",
         "SM-F916W",
-        "SM-F9160"
+        "SM-F9160",
+        "SM-N976B",
+        "SM-N976N",
+        "SM-N9760",
+        "SM-N976U",
+        "SM-N971N"
       ],
       "cscs": [],
       "publishedOn": "2026-12-11"
