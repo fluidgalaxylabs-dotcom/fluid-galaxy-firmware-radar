@@ -1,12 +1,14 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.10-1",
+  "dataVersion": "2026.12.10-2",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
     "TFA": "US",
     "TFO": "US",
-    "LYS": "LY"
+    "LYS": "LY",
+    "NPB": "NP",
+    "FKR": "US"
   },
   "devices": [
     {
@@ -412,6 +414,816 @@
       "generation": "S21 FE",
       "releaseYear": 2022,
       "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G780F",
+      "marketingName": "Samsung Galaxy S20 FE",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G780G",
+      "marketingName": "Samsung Galaxy S20 FE",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G781B",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G781U",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G781U1",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G781W",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G781N",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G7810",
+      "marketingName": "Samsung Galaxy S20 FE 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20 FE",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G980F",
+      "marketingName": "Samsung Galaxy S20",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G981B",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G981U",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G981U1",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G981N",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G981W",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G9810",
+      "marketingName": "Samsung Galaxy S20 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G985F",
+      "marketingName": "Samsung Galaxy S20+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G986B",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G986U",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G986U1",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G986N",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G986W",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G9860",
+      "marketingName": "Samsung Galaxy S20+ 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G988B",
+      "marketingName": "Samsung Galaxy S20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G988U1",
+      "marketingName": "Samsung Galaxy S20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G988N",
+      "marketingName": "Samsung Galaxy S20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G988W",
+      "marketingName": "Samsung Galaxy S20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G9880",
+      "marketingName": "Samsung Galaxy S20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N980F",
+      "marketingName": "Samsung Galaxy Note20",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N981B",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N981U",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N981U1",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N981N",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N981W",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N9810",
+      "marketingName": "Samsung Galaxy Note20 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N985F",
+      "marketingName": "Samsung Galaxy Note20 Ultra",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N986B",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N986U",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N986U1",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N986N",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N986W",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-N9860",
+      "marketingName": "Samsung Galaxy Note20 Ultra 5G",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note20",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G970F",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G970U",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G970U1",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G970N",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G970W",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G9700",
+      "marketingName": "Samsung Galaxy S10e",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G973F",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G973U",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G973U1",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G973N",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G973W",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G9730",
+      "marketingName": "Samsung Galaxy S10",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G975U",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G975U1",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G975N",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G975W",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G9750",
+      "marketingName": "Samsung Galaxy S10+",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G977B",
+      "marketingName": "Samsung Galaxy S10 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G977N",
+      "marketingName": "Samsung Galaxy S10 5G",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-G770F",
+      "marketingName": "Samsung Galaxy S10 Lite",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-G770U1",
+      "marketingName": "Samsung Galaxy S10 Lite",
+      "deviceType": "phone",
+      "series": "S",
+      "generation": "S10",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N970F",
+      "marketingName": "Samsung Galaxy Note10",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N970U",
+      "marketingName": "Samsung Galaxy Note10",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N970U1",
+      "marketingName": "Samsung Galaxy Note10",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N970W",
+      "marketingName": "Samsung Galaxy Note10",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N9700",
+      "marketingName": "Samsung Galaxy Note10",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N975U",
+      "marketingName": "Samsung Galaxy Note10+",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N975U1",
+      "marketingName": "Samsung Galaxy Note10+",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N975W",
+      "marketingName": "Samsung Galaxy Note10+",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N9750",
+      "marketingName": "Samsung Galaxy Note10+",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-N770F",
+      "marketingName": "Samsung Galaxy Note10 Lite",
+      "deviceType": "phone",
+      "series": "Note",
+      "generation": "Note10",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F700F",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F700N",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F700U",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F700U1",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F700W",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F7000",
+      "marketingName": "Samsung Galaxy Z Flip",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F707B",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F707N",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F707U",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F707U1",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F707W",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F7070",
+      "marketingName": "Samsung Galaxy Z Flip 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Flip",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F900F",
+      "marketingName": "Samsung Galaxy Fold",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold",
+      "releaseYear": 2019,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-F907B",
+      "marketingName": "Samsung Galaxy Fold 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F907N",
+      "marketingName": "Samsung Galaxy Fold 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold",
+      "releaseYear": 2019,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F916N",
+      "marketingName": "Samsung Galaxy Z Fold2 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold2",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F916W",
+      "marketingName": "Samsung Galaxy Z Fold2 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold2",
+      "releaseYear": 2020,
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-F9160",
+      "marketingName": "Samsung Galaxy Z Fold2 5G",
+      "deviceType": "phone",
+      "series": "Z",
+      "generation": "Fold2",
+      "releaseYear": 2020,
+      "connectivity": "5G"
     }
   ],
   "koreanCounterparts": {
@@ -581,6 +1393,115 @@
       ],
       "cscs": [
         "XFA"
+      ],
+      "publishedOn": "2026-12-11"
+    },
+    {
+      "id": "older-flagships-2026-12-10",
+      "kind": "model",
+      "models": [
+        "SM-G780F",
+        "SM-G780G",
+        "SM-G781B",
+        "SM-G781U",
+        "SM-G781U1",
+        "SM-G781W",
+        "SM-G781N",
+        "SM-G7810",
+        "SM-G980F",
+        "SM-G981B",
+        "SM-G981U",
+        "SM-G981U1",
+        "SM-G981N",
+        "SM-G981W",
+        "SM-G9810",
+        "SM-G985F",
+        "SM-G986B",
+        "SM-G986U",
+        "SM-G986U1",
+        "SM-G986N",
+        "SM-G986W",
+        "SM-G9860",
+        "SM-G988B",
+        "SM-G988U1",
+        "SM-G988N",
+        "SM-G988W",
+        "SM-G9880",
+        "SM-N980F",
+        "SM-N981B",
+        "SM-N981U",
+        "SM-N981U1",
+        "SM-N981N",
+        "SM-N981W",
+        "SM-N9810",
+        "SM-N985F",
+        "SM-N986B",
+        "SM-N986U",
+        "SM-N986U1",
+        "SM-N986N",
+        "SM-N986W",
+        "SM-N9860",
+        "SM-G970F",
+        "SM-G970U",
+        "SM-G970U1",
+        "SM-G970N",
+        "SM-G970W",
+        "SM-G9700",
+        "SM-G973F",
+        "SM-G973U",
+        "SM-G973U1",
+        "SM-G973N",
+        "SM-G973W",
+        "SM-G9730",
+        "SM-G975U",
+        "SM-G975U1",
+        "SM-G975N",
+        "SM-G975W",
+        "SM-G9750",
+        "SM-G977B",
+        "SM-G977N",
+        "SM-G770F",
+        "SM-G770U1",
+        "SM-N970F",
+        "SM-N970U",
+        "SM-N970U1",
+        "SM-N970W",
+        "SM-N9700",
+        "SM-N975U",
+        "SM-N975U1",
+        "SM-N975W",
+        "SM-N9750",
+        "SM-N770F",
+        "SM-F700F",
+        "SM-F700N",
+        "SM-F700U",
+        "SM-F700U1",
+        "SM-F700W",
+        "SM-F7000",
+        "SM-F707B",
+        "SM-F707N",
+        "SM-F707U",
+        "SM-F707U1",
+        "SM-F707W",
+        "SM-F7070",
+        "SM-F900F",
+        "SM-F907B",
+        "SM-F907N",
+        "SM-F916N",
+        "SM-F916W",
+        "SM-F9160"
+      ],
+      "cscs": [],
+      "publishedOn": "2026-12-11"
+    },
+    {
+      "id": "npb-region-2026-12-10",
+      "kind": "region",
+      "models": [
+        "SM-A245F"
+      ],
+      "cscs": [
+        "NPB"
       ],
       "publishedOn": "2026-12-11"
     }
