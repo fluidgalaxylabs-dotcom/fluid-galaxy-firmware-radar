@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.11-1",
+  "dataVersion": "2026.12.11-2",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -12,6 +12,22 @@
     "XAU": "US"
   },
   "devices": [
+    {
+      "modelCode": "SC-53F",
+      "marketingName": "Samsung Galaxy A25 5G",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A25 5G",
+      "connectivity": "5G"
+    },
+    {
+      "modelCode": "SM-X828U",
+      "marketingName": "Samsung Galaxy Tab S10+ 5G",
+      "deviceType": "tablet",
+      "series": "Tab S",
+      "generation": "S10+ 5G",
+      "connectivity": "5G"
+    },
     {
       "modelCode": "SM-A075M",
       "marketingName": "Samsung Galaxy A07",
@@ -1564,6 +1580,16 @@
         "NPB"
       ],
       "publishedOn": "2026-12-11"
+    },
+    {
+      "id": "model-names-x828u-sc53f-2026-12-11",
+      "kind": "model",
+      "models": [
+        "SM-X828U",
+        "SC-53F"
+      ],
+      "cscs": [],
+      "publishedOn": "2026-12-12"
     }
   ],
   "changelogCscs": {
