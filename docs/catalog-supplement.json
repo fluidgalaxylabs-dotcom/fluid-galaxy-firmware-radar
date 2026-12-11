@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.10-4",
+  "dataVersion": "2026.12.11-1",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -19,6 +19,15 @@
       "series": "A",
       "generation": "A07",
       "releaseYear": 2025,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A057M",
+      "marketingName": "Samsung Galaxy A05s",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A05s",
+      "releaseYear": 2023,
       "connectivity": "LTE"
     },
     {
