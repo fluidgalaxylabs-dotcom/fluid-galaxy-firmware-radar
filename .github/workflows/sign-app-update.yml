@@ -1,0 +1,72 @@
+# Signs docs/app-update.json whenever it changes on main (for example when it is edited on github.com),
+# so the app (every release after 1.12.0) accepts the new minimum version. Same rule as
+# scripts/sign-catalog-supplement.ps1: signed bytes = the file without a leading UTF-8 BOM and without "\r",
+# signature = base64 DER ECDSA P-256 / SHA-256. The key comes from the repository secret SIGNING_KEY_PEM.
+name: Sign app-update.json
+
+on:
+  push:
+    branches: [main]
+    paths: [docs/app-update.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sign-app-update
+  cancel-in-progress: false
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the file and sign it
+        id: sign
+        env:
+          SIGNING_KEY_PEM: ${{ secrets.SIGNING_KEY_PEM }}
+        run: |
+          set -euo pipefail
+          f=docs/app-update.json
+          umask 077
+          tmp=$(mktemp -d)
+          trap 'rm -rf "$tmp"' EXIT
+          sed '1s/^\xEF\xBB\xBF//' "$f" | tr -d '\r' > "$tmp/data"
+          size=$(wc -c < "$tmp/data")
+          if [ "$size" -gt 4000 ]; then echo "::error::$f is $size bytes; the app reads at most 4000."; exit 1; fi
+          python3 - "$tmp/data" <<'PY'
+          import json, sys
+          try:
+              d = json.load(open(sys.argv[1], encoding="utf-8"))
+          except Exception as e:
+              print(f"::error::docs/app-update.json is not valid JSON: {e}"); sys.exit(1)
+          v = d.get("minimumVersionCode") if isinstance(d, dict) else None
+          if not (isinstance(v, int) and not isinstance(v, bool) and v > 0):
+              print("::error::minimumVersionCode must be a positive whole number."); sys.exit(1)
+          print(f"minimumVersionCode = {v}")
+          PY
+          if [ -z "$SIGNING_KEY_PEM" ]; then echo "::error::Secret SIGNING_KEY_PEM is missing."; exit 1; fi
+          printf '%s\n' "$SIGNING_KEY_PEM" > "$tmp/key.pem"
+          openssl ec -in "$tmp/key.pem" -pubout -out "$tmp/pub.pem" 2>/dev/null
+          # Already signed correctly (also stops this job from signing its own commit again): nothing to do.
+          if [ -s "$f.sig" ] && base64 -d "$f.sig" > "$tmp/old.sig" 2>/dev/null \
+             && openssl dgst -sha256 -verify "$tmp/pub.pem" -signature "$tmp/old.sig" "$tmp/data" >/dev/null 2>&1; then
+            echo "Signature already valid."; echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          openssl dgst -sha256 -sign "$tmp/key.pem" -out "$tmp/sig" "$tmp/data"
+          openssl dgst -sha256 -verify "$tmp/pub.pem" -signature "$tmp/sig" "$tmp/data"
+          printf '%s\n' "$(base64 -w0 "$tmp/sig")" > "$f.sig"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Commit the signature
+        if: steps.sign.outputs.changed == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/app-update.json.sig
+          git commit -m "Sign app-update.json (minimumVersionCode $(python3 -c 'import json;print(json.load(open("docs/app-update.json",encoding="utf-8-sig"))["minimumVersionCode"])'))"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
