@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.11-2",
+  "dataVersion": "2026.12.11-3",
   "cscCountries": {
     "FWD": "MA",
     "TFV": "US",
@@ -1609,6 +1609,252 @@
   },
   "announcements": [
     {
+      "id": "rollout-box-fallback-sm-a166p-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy A16 5G (SM-A166P) cihazınızda Hindistan (INS) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy A16 5G (SM-A166P), the Rollout status box for the India (INS) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy A16 5G (SM-A166P) पर भारत (INS) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy A16 5G (SM-A166P) zeigt das Feld „Verteilungsstatus“ für die Region Indien (INS) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy A16 5G (SM-A166P), a caixa de estado da distribuição para a região Índia (INS) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy A16 5G (SM-A166P) Anda, kotak status peluncuran untuk wilayah India (INS) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy A16 5G(SM-A166P)에서 인도(INS) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy A16 5G (SM-A166P), l'encadré d'état du déploiement pour la région Inde (INS) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy A16 5G (SM-A166P), el cuadro de estado de distribución para la región India (INS) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy A16 5G ‏(SM-A166P)، يعرض مربع حالة التوزيع لمنطقة الهند ‏(INS) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy A16 5G（SM-A166P）では、インド（INS）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy A16 5G（SM-A166P）上，印度（INS）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-A166P"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
+      "id": "rollout-box-fallback-sm-e166p-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy F16 5G (SM-E166P) cihazınızda Hindistan (INS) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy F16 5G (SM-E166P), the Rollout status box for the India (INS) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy F16 5G (SM-E166P) पर भारत (INS) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy F16 5G (SM-E166P) zeigt das Feld „Verteilungsstatus“ für die Region Indien (INS) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy F16 5G (SM-E166P), a caixa de estado da distribuição para a região Índia (INS) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy F16 5G (SM-E166P) Anda, kotak status peluncuran untuk wilayah India (INS) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy F16 5G(SM-E166P)에서 인도(INS) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy F16 5G (SM-E166P), l'encadré d'état du déploiement pour la région Inde (INS) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy F16 5G (SM-E166P), el cuadro de estado de distribución para la región India (INS) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy F16 5G ‏(SM-E166P)، يعرض مربع حالة التوزيع لمنطقة الهند ‏(INS) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy F16 5G（SM-E166P）では、インド（INS）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy F16 5G（SM-E166P）上，印度（INS）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-E166P"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
+      "id": "rollout-box-fallback-sm-m166p-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy M16 5G (SM-M166P) cihazınızda Hindistan (INS) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy M16 5G (SM-M166P), the Rollout status box for the India (INS) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy M16 5G (SM-M166P) पर भारत (INS) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy M16 5G (SM-M166P) zeigt das Feld „Verteilungsstatus“ für die Region Indien (INS) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy M16 5G (SM-M166P), a caixa de estado da distribuição para a região Índia (INS) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy M16 5G (SM-M166P) Anda, kotak status peluncuran untuk wilayah India (INS) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy M16 5G(SM-M166P)에서 인도(INS) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy M16 5G (SM-M166P), l'encadré d'état du déploiement pour la région Inde (INS) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy M16 5G (SM-M166P), el cuadro de estado de distribución para la región India (INS) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy M16 5G ‏(SM-M166P)، يعرض مربع حالة التوزيع لمنطقة الهند ‏(INS) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy M16 5G（SM-M166P）では、インド（INS）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy M16 5G（SM-M166P）上，印度（INS）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-M166P"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
+      "id": "rollout-box-fallback-sm-s741b-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy S26 FE (SM-S741B) cihazınızda Güney Afrika (XFA) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy S26 FE (SM-S741B), the Rollout status box for the South Africa (XFA) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy S26 FE (SM-S741B) पर दक्षिण अफ़्रीका (XFA) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy S26 FE (SM-S741B) zeigt das Feld „Verteilungsstatus“ für die Region Südafrika (XFA) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy S26 FE (SM-S741B), a caixa de estado da distribuição para a região África do Sul (XFA) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy S26 FE (SM-S741B) Anda, kotak status peluncuran untuk wilayah Afrika Selatan (XFA) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy S26 FE(SM-S741B)에서 남아프리카 공화국(XFA) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy S26 FE (SM-S741B), l'encadré d'état du déploiement pour la région Afrique du Sud (XFA) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy S26 FE (SM-S741B), el cuadro de estado de distribución para la región Sudáfrica (XFA) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy S26 FE ‏(SM-S741B)، يعرض مربع حالة التوزيع لمنطقة جنوب أفريقيا ‏(XFA) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy S26 FE（SM-S741B）では、南アフリカ（XFA）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy S26 FE（SM-S741B）上，南非（XFA）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-S741B"
+      ],
+      "cscs": [
+        "XFA"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
+      "id": "rollout-box-fallback-sm-s9210-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy S24 (SM-S9210) cihazınızda Çin (CHC) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy S24 (SM-S9210), the Rollout status box for the China (CHC) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy S24 (SM-S9210) पर चीन (CHC) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy S24 (SM-S9210) zeigt das Feld „Verteilungsstatus“ für die Region China (CHC) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy S24 (SM-S9210), a caixa de estado da distribuição para a região China (CHC) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy S24 (SM-S9210) Anda, kotak status peluncuran untuk wilayah Tiongkok (CHC) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy S24(SM-S9210)에서 중국(CHC) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy S24 (SM-S9210), l'encadré d'état du déploiement pour la région Chine (CHC) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy S24 (SM-S9210), el cuadro de estado de distribución para la región China (CHC) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy S24 ‏(SM-S9210)، يعرض مربع حالة التوزيع لمنطقة الصين ‏(CHC) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy S24（SM-S9210）では、中国（CHC）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy S24（SM-S9210）上，中国（CHC）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-S9210"
+      ],
+      "cscs": [
+        "CHC"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
+      "id": "rollout-box-fallback-sm-s9280-2026-12-11",
+      "title": {
+        "tr": "Dağıtım kutusunda bilinen sorun",
+        "en": "Known issue in the rollout box",
+        "hi": "रोलआउट बॉक्स में ज्ञात समस्या",
+        "de": "Bekanntes Problem im Verteilungsfeld",
+        "pt": "Problema conhecido na caixa de distribuição",
+        "id": "Masalah yang diketahui di kotak peluncuran",
+        "ko": "배포 상자의 알려진 문제",
+        "fr": "Problème connu dans l'encadré de déploiement",
+        "es": "Problema conocido en el cuadro de distribución",
+        "ar": "مشكلة معروفة في مربع التوزيع",
+        "ja": "配信ボックスの既知の問題",
+        "zh": "推送框中的已知问题"
+      },
+      "text": {
+        "tr": "Galaxy S24 Ultra (SM-S9280) cihazınızda Çin (CHC) bölgesi için Dağıtım durumu kutusu aynı anda hem tahmini bir tarih aralığı hem de \"güvenilir tahmin üretilemez\" ya da \"tahmini aralık geçti\" gibi çelişkili yazılar gösteriyor. Sorunu biliyoruz; bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy S24 Ultra (SM-S9280), the Rollout status box for the China (CHC) region shows an estimated date range together with contradicting notes such as \"a reliable prediction cannot be generated\" or \"the estimated range has passed\". We know about this; it will be fixed in the next app update.",
+        "hi": "आपके Galaxy S24 Ultra (SM-S9280) पर चीन (CHC) क्षेत्र के लिए रोलआउट स्थिति बॉक्स एक अनुमानित तारीख सीमा के साथ \"विश्वसनीय अनुमान नहीं बनाया जा सकता\" या \"अनुमानित अवधि बीत चुकी है\" जैसे विरोधाभासी संदेश भी दिखाता है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy S24 Ultra (SM-S9280) zeigt das Feld „Verteilungsstatus“ für die Region China (CHC) einen geschätzten Zeitraum und zugleich widersprüchliche Hinweise wie „Keine zuverlässige Prognose möglich“ oder „Der geschätzte Zeitraum ist vorbei“. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy S24 Ultra (SM-S9280), a caixa de estado da distribuição para a região China (CHC) mostra um intervalo de datas estimado e, ao mesmo tempo, avisos contraditórios como \"não é possível gerar uma previsão fiável\" ou \"o intervalo estimado já passou\". Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy S24 Ultra (SM-S9280) Anda, kotak status peluncuran untuk wilayah Tiongkok (CHC) menampilkan perkiraan rentang tanggal sekaligus catatan yang bertentangan seperti \"prediksi yang andal tidak dapat dibuat\" atau \"rentang perkiraan sudah lewat\". Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy S24 Ultra(SM-S9280)에서 중국(CHC) 지역의 배포 상태 상자에 예상 날짜 범위와 함께 \"신뢰할 수 있는 예측을 생성할 수 없습니다\" 또는 \"예상 기간이 지났습니다\" 같은 모순된 안내가 표시됩니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy S24 Ultra (SM-S9280), l'encadré d'état du déploiement pour la région Chine (CHC) affiche une plage de dates estimée en même temps que des mentions contradictoires comme « aucune prévision fiable possible » ou « la période estimée est passée ». Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy S24 Ultra (SM-S9280), el cuadro de estado de distribución para la región China (CHC) muestra un intervalo de fechas estimado junto con avisos contradictorios como \"no se puede generar una predicción fiable\" o \"el intervalo estimado ya pasó\". Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy S24 Ultra ‏(SM-S9280)، يعرض مربع حالة التوزيع لمنطقة الصين ‏(CHC) نطاقًا زمنيًا تقديريًا ومعه ملاحظات متناقضة مثل \"لا يمكن إنشاء توقع موثوق\" أو \"انقضى النطاق التقديري\". نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy S24 Ultra（SM-S9280）では、中国（CHC）地域の配信状況ボックスに予想期間と同時に「信頼できる予測を作成できません」や「予想期間を過ぎました」などの矛盾する表示が出ます。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "在您的 Galaxy S24 Ultra（SM-S9280）上，中国（CHC）地区的推送状态框在显示预计日期范围的同时，还显示“无法生成可靠预测”或“预计时间段已过”等相互矛盾的说明。我们已了解此问题，将在下一次应用更新中修复。"
+      },
+      "models": [
+        "SM-S9280"
+      ],
+      "cscs": [
+        "CHC"
+      ],
+      "startsOn": "2026-12-11",
+      "endsOn": "2026-12-31",
+      "minVersionCode": 70,
+      "maxVersionCode": 71
+    },
+    {
       "id": "rollout-box-sm-s938b-2026-12-09",
       "title": {
         "tr": "Galaxy S25 Ultra (SM-S938B): dağıtım kutusundaki sorunu biliyoruz",
@@ -1757,240 +2003,6 @@
       },
       "models": [
         "SM-S938W"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s9380-2026-12-09",
-      "title": {
-        "tr": "Galaxy S25 Ultra (SM-S9380): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S25 Ultra (SM-S9380): we know about the rollout box problem",
-        "hi": "Galaxy S25 Ultra (SM-S9380): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S25 Ultra (SM-S9380): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S25 Ultra (SM-S9380): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S25 Ultra (SM-S9380): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S25 Ultra (SM-S9380): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S25 Ultra (SM-S9380) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S25 Ultra (SM-S9380): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S25 Ultra (SM-S9380): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S25 Ultra (SM-S9380)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S25 Ultra (SM-S9380)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S25 Ultra (SM-S9380) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S25 Ultra (SM-S9380), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S25 Ultra (SM-S9380) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S25 Ultra (SM-S9380) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S25 Ultra (SM-S9380), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S25 Ultra (SM-S9380) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S25 Ultra (SM-S9380) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S25 Ultra (SM-S9380), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S25 Ultra (SM-S9380), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S25 Ultra (SM-S9380)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S25 Ultra (SM-S9380) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S25 Ultra (SM-S9380) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S9380"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s948b-2026-12-09",
-      "title": {
-        "tr": "Galaxy S26 Ultra (SM-S948B): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S26 Ultra (SM-S948B): we know about the rollout box problem",
-        "hi": "Galaxy S26 Ultra (SM-S948B): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S26 Ultra (SM-S948B): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S26 Ultra (SM-S948B): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S26 Ultra (SM-S948B): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S26 Ultra (SM-S948B): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S26 Ultra (SM-S948B) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S26 Ultra (SM-S948B): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S26 Ultra (SM-S948B): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S26 Ultra (SM-S948B)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S26 Ultra (SM-S948B)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S26 Ultra (SM-S948B) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S26 Ultra (SM-S948B), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S26 Ultra (SM-S948B) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S26 Ultra (SM-S948B) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S26 Ultra (SM-S948B), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S26 Ultra (SM-S948B) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S26 Ultra (SM-S948B) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S26 Ultra (SM-S948B), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S26 Ultra (SM-S948B), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S26 Ultra (SM-S948B)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S26 Ultra (SM-S948B) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S26 Ultra (SM-S948B) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S948B"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s948u-2026-12-09",
-      "title": {
-        "tr": "Galaxy S26 Ultra (SM-S948U): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S26 Ultra (SM-S948U): we know about the rollout box problem",
-        "hi": "Galaxy S26 Ultra (SM-S948U): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S26 Ultra (SM-S948U): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S26 Ultra (SM-S948U): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S26 Ultra (SM-S948U): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S26 Ultra (SM-S948U): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S26 Ultra (SM-S948U) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S26 Ultra (SM-S948U): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S26 Ultra (SM-S948U): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S26 Ultra (SM-S948U)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S26 Ultra (SM-S948U)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S26 Ultra (SM-S948U) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S26 Ultra (SM-S948U), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S26 Ultra (SM-S948U) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S26 Ultra (SM-S948U) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S26 Ultra (SM-S948U), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S26 Ultra (SM-S948U) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S26 Ultra (SM-S948U) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S26 Ultra (SM-S948U), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S26 Ultra (SM-S948U), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S26 Ultra (SM-S948U)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S26 Ultra (SM-S948U) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S26 Ultra (SM-S948U) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S948U"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s948u1-2026-12-09",
-      "title": {
-        "tr": "Galaxy S26 Ultra (SM-S948U1): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S26 Ultra (SM-S948U1): we know about the rollout box problem",
-        "hi": "Galaxy S26 Ultra (SM-S948U1): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S26 Ultra (SM-S948U1): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S26 Ultra (SM-S948U1): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S26 Ultra (SM-S948U1): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S26 Ultra (SM-S948U1): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S26 Ultra (SM-S948U1) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S26 Ultra (SM-S948U1): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S26 Ultra (SM-S948U1): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S26 Ultra (SM-S948U1)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S26 Ultra (SM-S948U1)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S26 Ultra (SM-S948U1) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S26 Ultra (SM-S948U1), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S26 Ultra (SM-S948U1) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S26 Ultra (SM-S948U1) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S26 Ultra (SM-S948U1), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S26 Ultra (SM-S948U1) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S26 Ultra (SM-S948U1) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S26 Ultra (SM-S948U1), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S26 Ultra (SM-S948U1), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S26 Ultra (SM-S948U1)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S26 Ultra (SM-S948U1) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S26 Ultra (SM-S948U1) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S948U1"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s948w-2026-12-09",
-      "title": {
-        "tr": "Galaxy S26 Ultra (SM-S948W): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S26 Ultra (SM-S948W): we know about the rollout box problem",
-        "hi": "Galaxy S26 Ultra (SM-S948W): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S26 Ultra (SM-S948W): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S26 Ultra (SM-S948W): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S26 Ultra (SM-S948W): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S26 Ultra (SM-S948W): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S26 Ultra (SM-S948W) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S26 Ultra (SM-S948W): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S26 Ultra (SM-S948W): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S26 Ultra (SM-S948W)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S26 Ultra (SM-S948W)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S26 Ultra (SM-S948W) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S26 Ultra (SM-S948W), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S26 Ultra (SM-S948W) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S26 Ultra (SM-S948W) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S26 Ultra (SM-S948W), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S26 Ultra (SM-S948W) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S26 Ultra (SM-S948W) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S26 Ultra (SM-S948W), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S26 Ultra (SM-S948W), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S26 Ultra (SM-S948W)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S26 Ultra (SM-S948W) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S26 Ultra (SM-S948W) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S948W"
-      ],
-      "cscs": [],
-      "startsOn": "2026-12-09",
-      "endsOn": "2026-12-31",
-      "minVersionCode": 69,
-      "maxVersionCode": 69
-    },
-    {
-      "id": "rollout-box-sm-s9480-2026-12-09",
-      "title": {
-        "tr": "Galaxy S26 Ultra (SM-S9480): dağıtım kutusundaki sorunu biliyoruz",
-        "en": "Galaxy S26 Ultra (SM-S9480): we know about the rollout box problem",
-        "hi": "Galaxy S26 Ultra (SM-S9480): रोलआउट बॉक्स की समस्या हमें पता है",
-        "de": "Galaxy S26 Ultra (SM-S9480): Problem im Verteilungsfeld bekannt",
-        "pt": "Galaxy S26 Ultra (SM-S9480): sabemos do problema na caixa de distribuição",
-        "id": "Galaxy S26 Ultra (SM-S9480): kami tahu masalah di kotak distribusi",
-        "ko": "Galaxy S26 Ultra (SM-S9480): 배포 상태 상자의 문제를 알고 있습니다",
-        "fr": "Galaxy S26 Ultra (SM-S9480) : problème de l'encadré de déploiement connu",
-        "es": "Galaxy S26 Ultra (SM-S9480): conocemos el problema del cuadro de distribución",
-        "ar": "Galaxy S26 Ultra (SM-S9480): نحن على علم بمشكلة مربع التوزيع",
-        "ja": "Galaxy S26 Ultra (SM-S9480)：配信状況ボックスの問題を把握しています",
-        "zh": "Galaxy S26 Ultra (SM-S9480)：我们已知悉推送状态框的问题"
-      },
-      "text": {
-        "tr": "Galaxy S26 Ultra (SM-S9480) cihazınızda dağıtım durumu kutusundaki bazı açıklamalar kafa karıştırıcı ya da çelişkili görünüyor. Sorunun farkındayız. Gösterilen sürüm ve tahmini tarih doğrudur; açıklamaları bir sonraki güncellemede düzeltiyoruz.",
-        "en": "On your Galaxy S26 Ultra (SM-S9480), some explanations in the rollout status box look confusing or contradictory. We are aware of the problem. The version and the estimated date shown are correct; we are fixing the explanations in the next update.",
-        "hi": "आपके Galaxy S26 Ultra (SM-S9480) पर रोलआउट स्थिति बॉक्स की कुछ व्याख्याएँ भ्रामक या विरोधाभासी लग रही हैं। हमें इस समस्या की जानकारी है। दिखाया गया संस्करण और अनुमानित तारीख सही हैं; व्याख्याएँ अगले अपडेट में ठीक की जा रही हैं।",
-        "de": "Bei deinem Galaxy S26 Ultra (SM-S9480) wirken einige Erklärungen im Feld zum Verteilungsstatus verwirrend oder widersprüchlich. Das Problem ist uns bekannt. Die angezeigte Version und das geschätzte Datum sind korrekt; die Erklärungen korrigieren wir im nächsten Update.",
-        "pt": "No seu Galaxy S26 Ultra (SM-S9480), algumas explicações na caixa de estado da distribuição parecem confusas ou contraditórias. Estamos cientes do problema. A versão e a data estimada mostradas estão corretas; vamos corrigir as explicações na próxima atualização.",
-        "id": "Di Galaxy S26 Ultra (SM-S9480) Anda, beberapa penjelasan di kotak status distribusi tampak membingungkan atau bertentangan. Kami mengetahui masalah ini. Versi dan perkiraan tanggal yang ditampilkan sudah benar; penjelasannya kami perbaiki di pembaruan berikutnya.",
-        "ko": "Galaxy S26 Ultra (SM-S9480) 기기에서 배포 상태 상자의 일부 설명이 혼란스럽거나 서로 맞지 않게 보입니다. 문제를 알고 있습니다. 표시된 버전과 예상 날짜는 정확하며, 설명은 다음 업데이트에서 수정합니다.",
-        "fr": "Sur votre Galaxy S26 Ultra (SM-S9480), certaines explications de l'encadré d'état du déploiement paraissent confuses ou contradictoires. Nous sommes au courant du problème. La version et la date estimée affichées sont correctes ; nous corrigeons les explications dans la prochaine mise à jour.",
-        "es": "En tu Galaxy S26 Ultra (SM-S9480), algunas explicaciones del cuadro de estado de la distribución parecen confusas o contradictorias. Conocemos el problema. La versión y la fecha estimada que se muestran son correctas; corregiremos las explicaciones en la próxima actualización.",
-        "ar": "على جهازك Galaxy S26 Ultra (SM-S9480)، بعض الشروحات في مربع حالة التوزيع تبدو مربكة أو متناقضة. نحن على علم بالمشكلة. الإصدار والتاريخ التقديري المعروضان صحيحان، وسنصحح الشروحات في التحديث القادم.",
-        "ja": "お使いの Galaxy S26 Ultra (SM-S9480) で、配信状況ボックスの一部の説明が分かりにくい、または矛盾して見えます。この問題は把握しています。表示されているバージョンと予想日は正しく、説明は次のアップデートで修正します。",
-        "zh": "在您的 Galaxy S26 Ultra (SM-S9480) 上，推送状态框中的部分说明看起来令人困惑或相互矛盾。我们已知悉该问题。显示的版本和预计日期是正确的，说明文字将在下次更新中修正。"
-      },
-      "models": [
-        "SM-S9480"
       ],
       "cscs": [],
       "startsOn": "2026-12-09",
