@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.13-1",
+  "dataVersion": "2026.12.13-2",
   "cscCountries": {
     "MYM": "MM",
     "FWD": "MA",
@@ -405,6 +405,15 @@
       "series": "A",
       "generation": "A71",
       "releaseYear": 2020,
+      "connectivity": "LTE"
+    },
+    {
+      "modelCode": "SM-A145R",
+      "marketingName": "Samsung Galaxy A14",
+      "deviceType": "phone",
+      "series": "A",
+      "generation": "A14",
+      "releaseYear": 2023,
       "connectivity": "LTE"
     },
     {
