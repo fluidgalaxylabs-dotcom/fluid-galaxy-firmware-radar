@@ -1,7 +1,10 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.13-2",
+  "dataVersion": "2026.12.14-1",
   "cscCountries": {
+    "CPW": "GB",
+    "SOL": "CA",
+    "ZBR": "BR",
     "MYM": "MM",
     "FWD": "MA",
     "TFV": "US",
@@ -13,6 +16,8 @@
     "XAU": "US"
   },
   "devices": [
+    {"modelCode":"SM-A376E","marketingName":"Samsung Galaxy A37 5G","deviceType":"phone","series":"A","generation":"A37"},
+    {"modelCode":"SM-A127M","marketingName":"Samsung Galaxy A12","deviceType":"phone","series":"A","generation":"A12"},
     {"modelCode":"SM-A013F","marketingName":"Samsung Galaxy A01 Core","deviceType":"phone","series":"A","generation":"A01 Core"},
     {"modelCode":"SM-A013M","marketingName":"Samsung Galaxy A01 Core","deviceType":"phone","series":"A","generation":"A01 Core"},
     {"modelCode":"SM-A015F","marketingName":"Samsung Galaxy A01","deviceType":"phone","series":"A","generation":"A01"},
