@@ -1628,6 +1628,9 @@
   "cscFallbacks": {},
   "referenceCscs": {
     "models": {
+      "SM-N976B": [
+        "XEU"
+      ],
       "SM-S102DL": [
         "TFN",
         "TFV"
