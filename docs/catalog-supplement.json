@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.17-4",
+  "dataVersion": "2026.12.17-5",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -1927,6 +1927,55 @@
     }
   },
   "announcements": [
+    {
+      "id": "installed-card-same-region-revision-m346b-2026-12-17",
+      "title": {
+        "tr": "Yüklü yazılım kartında bilinen sorun",
+        "en": "Known issue in the installed firmware card",
+        "hi": "इंस्टॉल फ़र्मवेयर कार्ड में ज्ञात समस्या",
+        "de": "Bekanntes Problem in der Karte zur installierten Firmware",
+        "pt": "Problema conhecido no cartão do firmware instalado",
+        "id": "Masalah yang diketahui di kartu firmware terpasang",
+        "ko": "설치된 펌웨어 카드의 알려진 문제",
+        "fr": "Problème connu dans la carte du firmware installé",
+        "es": "Problema conocido en la tarjeta del firmware instalado",
+        "ar": "مشكلة معروفة في بطاقة البرنامج الثابت المثبت",
+        "ja": "インストール済みファームウェアカードの既知の問題",
+        "zh": "已安装固件卡片中的已知问题",
+        "th": "ปัญหาที่ทราบในการ์ดเฟิร์มแวร์ที่ติดตั้ง",
+        "ru": "Известная проблема в карточке установленной прошивки",
+        "it": "Problema noto nella scheda del firmware installato",
+        "ro": "Problemă cunoscută în cardul firmware-ului instalat"
+      },
+      "text": {
+        "tr": "Galaxy M34 5G (SM-M346B) cihazınızda yüklü olan M346BXXSEGZK6, resmi M346BXXUEGZK2'den daha yeni. Buna rağmen \"Bu telefonda yüklü\" kartı yanlışlıkla \"Güncelleme var\" gösteriyor. Cihazınız güncel, bir şey yapmanıza gerek yok. Sorunu biliyoruz, bir sonraki uygulama güncellemesinde düzelecek.",
+        "en": "On your Galaxy M34 5G (SM-M346B), the installed M346BXXSEGZK6 is newer than the official M346BXXUEGZK2, but the \"Installed on this phone\" card wrongly shows \"Update available\". Your phone is up to date, so you don't need to do anything. We know about this and it will be fixed in the next app update.",
+        "hi": "आपके Galaxy M34 5G (SM-M346B) पर इंस्टॉल M346BXXSEGZK6, आधिकारिक M346BXXUEGZK2 से नया है, फिर भी \"इस फ़ोन पर इंस्टॉल है\" कार्ड गलती से \"अपडेट उपलब्ध\" दिखाता है। आपका फ़ोन अप टू डेट है, आपको कुछ करने की ज़रूरत नहीं है। हमें इसकी जानकारी है; यह अगले ऐप अपडेट में ठीक हो जाएगा।",
+        "de": "Auf deinem Galaxy M34 5G (SM-M346B) ist die installierte M346BXXSEGZK6 neuer als die offizielle M346BXXUEGZK2, trotzdem zeigt die Karte „Auf diesem Telefon installiert“ fälschlich „Update verfügbar“. Dein Telefon ist aktuell, du musst nichts tun. Das Problem ist uns bekannt und wird mit dem nächsten App-Update behoben.",
+        "pt": "No seu Galaxy M34 5G (SM-M346B), a M346BXXSEGZK6 instalada é mais recente do que a oficial M346BXXUEGZK2, mas o cartão \"Instalado neste telefone\" mostra por engano \"Atualização disponível\". O seu telefone está atualizado, não precisa de fazer nada. Já conhecemos o problema; será corrigido na próxima atualização da app.",
+        "id": "Di Galaxy M34 5G (SM-M346B) Anda, M346BXXSEGZK6 yang terpasang lebih baru daripada M346BXXUEGZK2 resmi, tetapi kartu \"Terpasang di ponsel ini\" keliru menampilkan \"Pembaruan tersedia\". Ponsel Anda sudah terbaru, Anda tidak perlu melakukan apa pun. Kami mengetahui masalah ini; akan diperbaiki pada pembaruan aplikasi berikutnya.",
+        "ko": "Galaxy M34 5G (SM-M346B)에 설치된 M346BXXSEGZK6은 공식 M346BXXUEGZK2보다 최신인데도 \"이 휴대폰에 설치됨\" 카드가 \"업데이트 있음\"으로 잘못 표시합니다. 휴대폰은 최신 상태이므로 아무것도 하실 필요가 없습니다. 이 문제를 알고 있으며 다음 앱 업데이트에서 수정됩니다.",
+        "fr": "Sur votre Galaxy M34 5G (SM-M346B), la version installée M346BXXSEGZK6 est plus récente que la version officielle M346BXXUEGZK2, mais la carte « Installé sur ce téléphone » affiche à tort « Mise à jour disponible ». Votre téléphone est à jour, vous n'avez rien à faire. Nous connaissons le problème ; il sera corrigé dans la prochaine mise à jour de l'application.",
+        "es": "En tu Galaxy M34 5G (SM-M346B), la M346BXXSEGZK6 instalada es más reciente que la oficial M346BXXUEGZK2, pero la tarjeta \"Instalado en este teléfono\" muestra por error \"Actualización disponible\". Tu teléfono está actualizado, no tienes que hacer nada. Conocemos el problema; se corregirá en la próxima actualización de la app.",
+        "ar": "على جهازك Galaxy M34 5G (SM-M346B)، الإصدار المثبت M346BXXSEGZK6 أحدث من الإصدار الرسمي M346BXXUEGZK2، لكن بطاقة \"مثبت على هذا الهاتف\" تعرض خطأً \"يتوفر تحديث\". هاتفك محدّث ولا تحتاج إلى فعل أي شيء. نحن على علم بالمشكلة وسيتم إصلاحها في التحديث القادم للتطبيق.",
+        "ja": "お使いの Galaxy M34 5G (SM-M346B) にインストールされている M346BXXSEGZK6 は公式の M346BXXUEGZK2 より新しいのに、「この端末にインストール済み」カードが誤って「アップデートあり」と表示しています。端末は最新の状態なので、何もする必要はありません。この問題は把握しており、次回のアプリ更新で修正されます。",
+        "zh": "您的 Galaxy M34 5G (SM-M346B) 上安装的 M346BXXSEGZK6 比官方的 M346BXXUEGZK2 更新，但“已安装在此手机上”卡片错误地显示“有可用更新”。您的手机已是最新，无需进行任何操作。我们已了解此问题，将在下一次应用更新中修复。",
+        "th": "ใน Galaxy M34 5G (SM-M346B) ของคุณ M346BXXSEGZK6 ที่ติดตั้งอยู่ใหม่กว่า M346BXXUEGZK2 ที่เป็นทางการ แต่การ์ด \"ติดตั้งในโทรศัพท์เครื่องนี้\" แสดงผิดว่า \"มีอัปเดต\" โทรศัพท์ของคุณเป็นเวอร์ชันล่าสุดแล้ว ไม่ต้องทำอะไร เราทราบปัญหานี้แล้วและจะแก้ไขในการอัปเดตแอปครั้งถัดไป",
+        "ru": "На вашем Galaxy M34 5G (SM-M346B) установленная M346BXXSEGZK6 новее официальной M346BXXUEGZK2, но карточка «Установлено на этом телефоне» ошибочно показывает «Доступно обновление». Ваш телефон обновлён, ничего делать не нужно. Мы знаем об этой проблеме; она будет исправлена в следующем обновлении приложения.",
+        "it": "Sul tuo Galaxy M34 5G (SM-M346B), la M346BXXSEGZK6 installata è più recente della M346BXXUEGZK2 ufficiale, ma la scheda \"Installato su questo telefono\" mostra per errore \"Aggiornamento disponibile\". Il telefono è aggiornato, non devi fare nulla. Conosciamo il problema; sarà risolto nel prossimo aggiornamento dell'app.",
+        "ro": "Pe Galaxy M34 5G (SM-M346B), versiunea instalată M346BXXSEGZK6 este mai nouă decât cea oficială M346BXXUEGZK2, dar cardul „Instalat pe acest telefon” arată greșit „Actualizare disponibilă”. Telefonul tău este la zi, nu trebuie să faci nimic. Cunoaștem problema; va fi rezolvată în următoarea actualizare a aplicației."
+      },
+      "models": [
+        "SM-M346B"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-17",
+      "endsOn": "2027-01-15",
+      "minVersionCode": 70,
+      "maxVersionCode": 76
+    },
     {
       "id": "rollout-box-same-month-korea-s938-2026-12-17",
       "title": {
