@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.17-5",
+  "dataVersion": "2026.12.20-1",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -187,6 +187,10 @@
     {"modelCode":"SM-J3300","marketingName":"Samsung Galaxy J3","deviceType":"phone","series":"J","generation":"J3"},
     {"modelCode":"SM-J330F","marketingName":"Samsung Galaxy J3 (2017)","deviceType":"phone","series":"J","generation":"J3 (2017)"},
     {"modelCode":"SM-J330FN","marketingName":"Samsung Galaxy J3 (2017)","deviceType":"phone","series":"J","generation":"J3 (2017)"},
+    {"modelCode":"SM-A025M","marketingName":"Samsung Galaxy A02s","deviceType":"phone","series":"A","generation":"A02s"},
+    {"modelCode":"SM-M127G","marketingName":"Samsung Galaxy M12","deviceType":"phone","series":"M","generation":"M12"},
+    {"modelCode":"SM-J510F","marketingName":"Samsung Galaxy J5 (2016)","deviceType":"phone","series":"J","generation":"J5 (2016)"},
+    {"modelCode":"SM-J337T","marketingName":"Samsung Galaxy J3 Star","deviceType":"phone","series":"J","generation":"J3 Star"},
     {"modelCode":"SM-J330G","marketingName":"Samsung Galaxy J3 Pro","deviceType":"phone","series":"J","generation":"J3 Pro"},
     {"modelCode":"SM-J330L","marketingName":"Samsung Galaxy J3 (2017)","deviceType":"phone","series":"J","generation":"J3 (2017)"},
     {"modelCode":"SM-J330N","marketingName":"Samsung Galaxy J3 (2017)","deviceType":"phone","series":"J","generation":"J3 (2017)"},
