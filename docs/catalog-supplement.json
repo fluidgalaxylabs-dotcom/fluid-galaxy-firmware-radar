@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.22-1",
+  "dataVersion": "2026.12.22-2",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -17,7 +17,9 @@
     "XAU": "US",
     "AFG": "AF",
     "BTE": "GB",
-    "CHR": "CA"
+    "CHR": "CA",
+    "EUY": "EU",
+    "CGU": "GT"
   },
   "devices": [
     {"modelCode":"SM-A032F","marketingName":"Samsung Galaxy A03 Core","deviceType":"phone","series":"A","generation":"A03 Core"},
