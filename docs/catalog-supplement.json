@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.21-1",
+  "dataVersion": "2026.12.22-1",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -20,6 +20,8 @@
     "CHR": "CA"
   },
   "devices": [
+    {"modelCode":"SM-A032F","marketingName":"Samsung Galaxy A03 Core","deviceType":"phone","series":"A","generation":"A03 Core"},
+    {"modelCode":"SM-A035F","marketingName":"Samsung Galaxy A03","deviceType":"phone","series":"A","generation":"A03"},
     {"modelCode":"SM-J260MU","marketingName":"Samsung Galaxy J2 Core","deviceType":"phone","series":"J","generation":"J2 Core"},
     {"modelCode":"SM-A520W","marketingName":"Samsung Galaxy A5 (2017)","deviceType":"phone","series":"A","generation":"A5 (2017)"},
     {"modelCode":"SM-G781V","marketingName":"Samsung Galaxy S20 FE 5G","deviceType":"phone","series":"S","generation":"S20 FE","releaseYear":2020,"connectivity":"5G"},
