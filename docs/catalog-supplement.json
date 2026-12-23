@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.23-3",
+  "dataVersion": "2026.12.23-4",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -19,7 +19,9 @@
     "BTE": "GB",
     "CHR": "CA",
     "EUY": "EU",
-    "CGU": "GT"
+    "CGU": "GT",
+    "UFN": "AR",
+    "DSG": "US"
   },
   "devices": [
     {"modelCode":"SM-A576S","marketingName":"Samsung Galaxy Quantum7","deviceType":"phone","series":"A","generation":"Quantum7","releaseYear":2026,"connectivity":"5G"},
