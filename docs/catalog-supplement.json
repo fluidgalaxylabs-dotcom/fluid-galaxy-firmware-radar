@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.23-1",
+  "dataVersion": "2026.12.23-2",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -594,7 +594,28 @@
     }
   },
   "oneUiReleases": [],
-  "versionMappings": [],
+  "versionMappings": [
+    {"modelCode": "SM-S942B", "apBuild": "S942BXXU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S942B", "apBuild": "S942BXXU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S942U", "apBuild": "S942USQU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S942U", "apBuild": "S942USQU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S942U1", "apBuild": "S942U1UEU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S942U1", "apBuild": "S942U1UEU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947B", "apBuild": "S947BXXU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947B", "apBuild": "S947BXXU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947U", "apBuild": "S947USQU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947U", "apBuild": "S947USQU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947U1", "apBuild": "S947U1UEU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S947U1", "apBuild": "S947U1UEU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948B", "apBuild": "S948BXXU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948B", "apBuild": "S948BXXU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948N", "apBuild": "S948NKSU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948N", "apBuild": "S948NKSU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948U", "apBuild": "S948USQU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948U", "apBuild": "S948USQU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948U1", "apBuild": "S948U1UEU7ZZLF", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.sammobile.com/news/galaxy-s26-one-ui-9-5-beta-3-hotfix-update-released/", "checkedAt": "2026-12-23"},
+    {"modelCode": "SM-S948U1", "apBuild": "S948U1UEU7ZZLC", "androidVersion": "17", "oneUiVersion": "9.5", "status": "estimated", "source": "https://www.androidauthority.com/samsung-galaxy-s26-one-ui-9-5-beta-3-3746606/", "checkedAt": "2026-12-23"}
+  ],
   "noEstimateModels": [],
   "fixNotices": [
     {"id":"catalog-models-2026-12-08","kind":"model","models":["SM-A715F","SM-A145P","SM-A125F","SM-A705F","SM-G975F","SM-N975F","SM-X133","SM-A245N","SM-A175N","SM-W9023","SM-W7023","SM-W9024","SM-W7024","SM-W9025","SM-W7025","SM-W9026","SM-W9027","SM-M076B","SM-E076B","SM-E176E","SM-M476B","SM-X210R","SM-X216R"],"cscs":[],"publishedOn":"2026-12-09"},
