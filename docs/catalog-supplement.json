@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.23-4",
+  "dataVersion": "2026.12.29-1",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -493,7 +493,12 @@
     {"modelCode":"SM-F907N","marketingName":"Samsung Galaxy Fold 5G","deviceType":"phone","series":"Z","generation":"Fold","releaseYear":2019,"connectivity":"5G"},
     {"modelCode":"SM-F916N","marketingName":"Samsung Galaxy Z Fold2","deviceType":"phone","series":"Z","generation":"Fold2","releaseYear":2020,"connectivity":"5G"},
     {"modelCode":"SM-F916W","marketingName":"Samsung Galaxy Z Fold2","deviceType":"phone","series":"Z","generation":"Fold2","releaseYear":2020,"connectivity":"5G"},
-    {"modelCode":"SM-F9160","marketingName":"Samsung Galaxy Z Fold2 5G","deviceType":"phone","series":"Z","generation":"Fold2","releaseYear":2020,"connectivity":"5G"}
+    {"modelCode":"SM-F9160","marketingName":"Samsung Galaxy Z Fold2 5G","deviceType":"phone","series":"Z","generation":"Fold2","releaseYear":2020,"connectivity":"5G"},
+    {"modelCode":"SM-A022F","marketingName":"Samsung Galaxy A02","deviceType":"phone","series":"A","generation":"A02"},
+    {"modelCode":"SM-A037F","marketingName":"Samsung Galaxy A03s","deviceType":"phone","series":"A","generation":"A03s"},
+    {"modelCode":"SM-J410F","marketingName":"Samsung Galaxy J4 Core","deviceType":"phone","series":"J","generation":"J4 Core"},
+    {"modelCode":"SM-J200GU","marketingName":"Samsung Galaxy J2","deviceType":"phone","series":"J","generation":"J2"},
+    {"modelCode":"SC-02L","marketingName":"Samsung Galaxy Feel2","deviceType":"phone","series":"Feel","generation":"Feel2"}
   ],
   "koreanCounterparts": {
     "SM-S356V": "SM-A356N",
