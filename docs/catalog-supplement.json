@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.29-1",
+  "dataVersion": "2026.12.29-2",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -648,7 +648,58 @@
       ]
     }
   },
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "m556b-ins-rollout-pending-2026-12-29",
+      "title": {
+        "tr": "Galaxy M55 5G: bilinen sorun",
+        "en": "Galaxy M55 5G: known issue",
+        "hi": "Galaxy M55 5G: ज्ञात समस्या",
+        "de": "Galaxy M55 5G: bekanntes Problem",
+        "pt": "Galaxy M55 5G: problema conhecido",
+        "id": "Galaxy M55 5G: masalah yang diketahui",
+        "ko": "Galaxy M55 5G: 알려진 문제",
+        "fr": "Galaxy M55 5G : problème connu",
+        "es": "Galaxy M55 5G: problema conocido",
+        "ar": "Galaxy M55 5G: مشكلة معروفة",
+        "ja": "Galaxy M55 5G：既知の問題",
+        "zh": "Galaxy M55 5G：已知问题",
+        "th": "Galaxy M55 5G: ปัญหาที่ทราบแล้ว",
+        "ru": "Galaxy M55 5G: известная проблема",
+        "it": "Galaxy M55 5G: problema noto",
+        "ro": "Galaxy M55 5G: problemă cunoscută",
+        "pl": "Galaxy M55 5G: znany problem"
+      },
+      "text": {
+        "tr": "Galaxy M55 5G (SM-M556B) için Dağıtım durumu kutusu yeni sürümü yanlışlıkla \"Bekleniyor\" gösterebilir. Güncelleme Hindistan'da yayınlandı. Sorunu biliyoruz, sonraki sürümde düzelecek.",
+        "en": "For the Galaxy M55 5G (SM-M556B), the Rollout status box may wrongly show the new version as \"Pending\". The update has been released in India. We know about the problem and it will be fixed in the next app version.",
+        "hi": "Galaxy M55 5G (SM-M556B) के लिए \"रोलआउट स्थिति\" बॉक्स नए संस्करण को गलती से \"प्रतीक्षित\" दिखा सकता है। अपडेट भारत में जारी हो चुका है। हमें इस समस्या की जानकारी है और इसे ऐप के अगले संस्करण में ठीक कर दिया जाएगा।",
+        "de": "Beim Galaxy M55 5G (SM-M556B) kann das Feld \"Verteilungsstatus\" die neue Version fälschlicherweise als \"Ausstehend\" anzeigen. Das Update wurde in Indien veröffentlicht. Das Problem ist uns bekannt und wird in der nächsten App-Version behoben.",
+        "pt": "No Galaxy M55 5G (SM-M556B), a caixa \"Status da distribuição\" pode mostrar a nova versão como \"Pendente\" por engano. A atualização já foi lançada na Índia. Conhecemos o problema e ele será corrigido na próxima versão do app.",
+        "id": "Untuk Galaxy M55 5G (SM-M556B), kotak \"Status distribusi\" dapat keliru menampilkan versi baru sebagai \"Menunggu\". Pembaruan sudah dirilis di India. Kami mengetahui masalah ini dan akan memperbaikinya di versi aplikasi berikutnya.",
+        "ko": "Galaxy M55 5G(SM-M556B)에서 \"배포 상태\" 상자가 새 버전을 \"대기 중\"으로 잘못 표시할 수 있습니다. 업데이트는 인도에서 이미 배포되었습니다. 이 문제를 알고 있으며 다음 앱 버전에서 수정될 예정입니다.",
+        "fr": "Pour le Galaxy M55 5G (SM-M556B), l’encadré « État du déploiement » peut afficher par erreur la nouvelle version comme « En attente ». La mise à jour a été publiée en Inde. Nous connaissons le problème et il sera corrigé dans la prochaine version de l’application.",
+        "es": "En el Galaxy M55 5G (SM-M556B), el cuadro \"Estado de la distribución\" puede mostrar por error la nueva versión como \"Pendiente\". La actualización ya se ha publicado en la India. Conocemos el problema y se corregirá en la próxima versión de la aplicación.",
+        "ar": "بالنسبة إلى Galaxy M55 5G (SM-M556B)، قد يعرض مربع \"حالة التوزيع\" الإصدار الجديد على أنه \"قيد الانتظار\" عن طريق الخطأ. صدر التحديث بالفعل في الهند. نحن على علم بالمشكلة وسيتم إصلاحها في الإصدار القادم من التطبيق.",
+        "ja": "Galaxy M55 5G（SM-M556B）で、「配信状況」ボックスに新しいバージョンが誤って「待機中」と表示されることがあります。アップデートはインドですでに配信されています。この問題は把握しており、アプリの次のバージョンで修正されます。",
+        "zh": "对于 Galaxy M55 5G（SM-M556B），“推送状态”框可能会将新版本误显示为“等待中”。该更新已在印度发布。我们已了解此问题，将在应用的下一个版本中修复。",
+        "th": "สำหรับ Galaxy M55 5G (SM-M556B) กล่อง \"สถานะการปล่อยอัปเดต\" อาจแสดงเวอร์ชันใหม่เป็น \"รอดำเนินการ\" โดยไม่ถูกต้อง อัปเดตนี้ปล่อยในอินเดียแล้ว เราทราบปัญหานี้แล้วและจะแก้ไขในแอปเวอร์ชันถัดไป",
+        "ru": "Для Galaxy M55 5G (SM-M556B) в блоке «Статус выпуска» новая версия может ошибочно отображаться как «Ожидается». Обновление уже выпущено в Индии. Мы знаем о проблеме, она будет исправлена в следующей версии приложения.",
+        "it": "Per Galaxy M55 5G (SM-M556B), il riquadro \"Stato della distribuzione\" può mostrare per errore la nuova versione come \"In attesa\". L'aggiornamento è stato rilasciato in India. Siamo a conoscenza del problema e verrà corretto nella prossima versione dell'app.",
+        "ro": "Pentru Galaxy M55 5G (SM-M556B), caseta „Starea distribuției” poate afișa din greșeală noua versiune ca „În așteptare”. Actualizarea a fost lansată în India. Cunoaștem problema și va fi remediată în următoarea versiune a aplicației.",
+        "pl": "W przypadku Galaxy M55 5G (SM-M556B) pole „Stan dystrybucji” może błędnie pokazywać nową wersję jako „Oczekuje”. Aktualizacja została wydana w Indiach. Znamy ten problem i naprawimy go w następnej wersji aplikacji."
+      },
+      "models": [
+        "SM-M556B"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-29",
+      "endsOn": "2027-01-12",
+      "maxVersionCode": 85
+    }
+  ],
   "deviceCorrections": [
     {"modelCode":"SM-M446K","marketingName":"Samsung Galaxy Jump3","deviceType":"phone","series":"M","generation":"Jump3","releaseYear":2023,"connectivity":"5G"},
     {"modelCode":"SM-X520","marketingName":"Samsung Galaxy Tab S10 FE","deviceType":"tablet","series":"Tab S","generation":"S10 FE","releaseYear":2025,"connectivity":"Wi-Fi"},
