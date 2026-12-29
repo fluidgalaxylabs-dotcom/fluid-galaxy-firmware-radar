@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.29-2",
+  "dataVersion": "2026.12.29-3",
   "cscCountries": {
     "CPW": "GB",
     "SOL": "CA",
@@ -43,6 +43,9 @@
     {"modelCode":"SM-A520W","marketingName":"Samsung Galaxy A5 (2017)","deviceType":"phone","series":"A","generation":"A5 (2017)","releaseYear":2017},
     {"modelCode":"SM-G781V","marketingName":"Samsung Galaxy S20 FE 5G","deviceType":"phone","series":"S","generation":"S20 FE","releaseYear":2020,"connectivity":"5G"},
     {"modelCode":"SM-A376E","marketingName":"Samsung Galaxy A37 5G","deviceType":"phone","series":"A","generation":"A37","releaseYear":2026},
+    {"modelCode":"SM-A566E","marketingName":"Samsung Galaxy A56 5G","deviceType":"phone","series":"A","generation":"A56","releaseYear":2025,"connectivity":"5G"},
+    {"modelCode":"SM-A366E","marketingName":"Samsung Galaxy A36 5G","deviceType":"phone","series":"A","generation":"A36","releaseYear":2025,"connectivity":"5G"},
+    {"modelCode":"SM-A156E","marketingName":"Samsung Galaxy A15 5G","deviceType":"phone","series":"A","generation":"A15","releaseYear":2023,"connectivity":"5G"},
     {"modelCode":"SM-A045M","marketingName":"Samsung Galaxy A04","deviceType":"phone","series":"A","generation":"A04","releaseYear":2022,"connectivity":"LTE"},
     {"modelCode":"SM-A127F","marketingName":"Samsung Galaxy A12","deviceType":"phone","series":"A","generation":"A12","releaseYear":2021},
     {"modelCode":"SM-A156M","marketingName":"Samsung Galaxy A15 5G","deviceType":"phone","series":"A","generation":"A15","releaseYear":2023,"connectivity":"5G"},
@@ -698,6 +701,57 @@
       "startsOn": "2026-12-29",
       "endsOn": "2027-01-12",
       "maxVersionCode": 85
+    },
+    {
+      "id": "memory-size-in-name-2026-12-29",
+      "title": {
+        "tr": "Bir sorunu düzelttik",
+        "en": "We fixed a problem",
+        "hi": "हमने एक समस्या ठीक कर दी",
+        "de": "Wir haben ein Problem behoben",
+        "pt": "Corrigimos um problema",
+        "id": "Kami telah memperbaiki masalah",
+        "ko": "문제를 해결했습니다",
+        "fr": "Nous avons corrigé un problème",
+        "es": "Hemos corregido un problema",
+        "ar": "أصلحنا مشكلة",
+        "ja": "問題を修正しました",
+        "zh": "我们修复了一个问题",
+        "th": "เราแก้ไขปัญหาแล้ว",
+        "ru": "Мы исправили проблему",
+        "it": "Abbiamo risolto un problema",
+        "ro": "Am remediat o problemă",
+        "pl": "Naprawiliśmy problem"
+      },
+      "text": {
+        "tr": "Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) ve A15 5G (SM-A156E) modellerinde telefon adının yanında \"(8 GB Memory)\" yazıyordu. Telefonunuzun belleği farklı olsa da bu yazı çıkabiliyordu. Yazıyı kaldırdık. Bildiren kullanıcımıza teşekkür ederiz.",
+        "en": "On the Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) and A15 5G (SM-A156E), \"(8 GB Memory)\" was shown next to the phone name. It could appear even if your phone has a different amount of memory. We have removed it. Thank you to the user who reported it.",
+        "hi": "Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) और A15 5G (SM-A156E) मॉडल में फ़ोन के नाम के साथ \"(8 GB Memory)\" लिखा दिखता था। आपके फ़ोन की मेमोरी अलग होने पर भी यह दिख सकता था। हमने इसे हटा दिया है। इसकी जानकारी देने वाले उपयोगकर्ता का धन्यवाद।",
+        "de": "Beim Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) und A15 5G (SM-A156E) stand neben dem Telefonnamen \"(8 GB Memory)\". Das konnte auch dann erscheinen, wenn Ihr Telefon anders viel Speicher hat. Wir haben den Zusatz entfernt. Vielen Dank an die Person, die uns das gemeldet hat.",
+        "pt": "Nos modelos Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) e A15 5G (SM-A156E), aparecia \"(8 GB Memory)\" ao lado do nome do telefone. Isso podia aparecer mesmo que a memória do seu telefone fosse diferente. Removemos esse texto. Agradecemos a quem nos avisou.",
+        "id": "Pada Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E), dan A15 5G (SM-A156E), tulisan \"(8 GB Memory)\" muncul di samping nama ponsel. Tulisan ini bisa muncul meskipun memori ponsel Anda berbeda. Kami sudah menghapusnya. Terima kasih kepada pengguna yang melaporkannya.",
+        "ko": "Galaxy A56 5G(SM-A566E), A36 5G(SM-A366E), A15 5G(SM-A156E) 모델에서 휴대전화 이름 옆에 \"(8 GB Memory)\"가 표시되었습니다. 휴대전화의 메모리 용량이 달라도 표시될 수 있었습니다. 이 문구를 삭제했습니다. 알려 주신 사용자께 감사드립니다.",
+        "fr": "Sur les Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) et A15 5G (SM-A156E), la mention \"(8 GB Memory)\" s’affichait à côté du nom du téléphone. Elle pouvait apparaître même si la mémoire de votre téléphone est différente. Nous l’avons supprimée. Merci à la personne qui nous l’a signalé.",
+        "es": "En los modelos Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) y A15 5G (SM-A156E) aparecía \"(8 GB Memory)\" junto al nombre del teléfono. Podía aparecer aunque la memoria de su teléfono fuera distinta. Hemos eliminado ese texto. Gracias a la persona que nos avisó.",
+        "ar": "في أجهزة Galaxy A56 5G (SM-A566E) وA36 5G (SM-A366E) وA15 5G (SM-A156E)، كانت عبارة \"(8 GB Memory)\" تظهر بجانب اسم الهاتف. وكان من الممكن أن تظهر حتى لو كانت ذاكرة هاتفك مختلفة. لقد أزلنا هذه العبارة. نشكر المستخدم الذي أبلغنا بذلك.",
+        "ja": "Galaxy A56 5G（SM-A566E）、A36 5G（SM-A366E）、A15 5G（SM-A156E）で、端末名の横に「(8 GB Memory)」と表示されていました。お使いの端末のメモリ容量が異なる場合でも表示されることがありました。この表示を削除しました。ご報告くださったユーザーの方に感謝いたします。",
+        "zh": "在 Galaxy A56 5G（SM-A566E）、A36 5G（SM-A366E）和 A15 5G（SM-A156E）上，手机名称旁会显示“(8 GB Memory)”。即使您手机的内存不同，也可能出现这段文字。我们已将其移除。感谢反馈此问题的用户。",
+        "th": "ใน Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) และ A15 5G (SM-A156E) มีข้อความ \"(8 GB Memory)\" แสดงอยู่ข้างชื่อโทรศัพท์ ข้อความนี้อาจแสดงแม้ว่าหน่วยความจำของโทรศัพท์คุณจะไม่ตรงกัน เราได้นำข้อความนี้ออกแล้ว ขอขอบคุณผู้ใช้ที่แจ้งปัญหานี้",
+        "ru": "На Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) и A15 5G (SM-A156E) рядом с названием телефона отображалось \"(8 GB Memory)\". Эта надпись могла появляться, даже если объём памяти вашего телефона другой. Мы её убрали. Спасибо пользователю, который сообщил об этом.",
+        "it": "Su Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) e A15 5G (SM-A156E), accanto al nome del telefono compariva \"(8 GB Memory)\". Poteva comparire anche se la memoria del tuo telefono è diversa. Abbiamo rimosso questa scritta. Grazie a chi ce l'ha segnalato.",
+        "ro": "Pe modelele Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) și A15 5G (SM-A156E), lângă numele telefonului apărea \"(8 GB Memory)\". Textul putea apărea chiar dacă memoria telefonului dvs. este diferită. L-am eliminat. Îi mulțumim utilizatorului care ne-a semnalat problema.",
+        "pl": "W modelach Galaxy A56 5G (SM-A566E), A36 5G (SM-A366E) i A15 5G (SM-A156E) obok nazwy telefonu wyświetlało się \"(8 GB Memory)\". Ten napis mógł się pojawiać, nawet jeśli Twój telefon ma inną ilość pamięci. Usunęliśmy go. Dziękujemy osobie, która to zgłosiła."
+      },
+      "models": [
+        "SM-A566E",
+        "SM-A366E",
+        "SM-A156E"
+      ],
+      "cscs": [
+        "INS"
+      ],
+      "startsOn": "2026-12-29",
+      "endsOn": "2027-01-12"
     }
   ],
   "deviceCorrections": [
